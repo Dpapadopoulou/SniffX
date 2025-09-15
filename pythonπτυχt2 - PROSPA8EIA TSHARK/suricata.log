@@ -1,0 +1,1180 @@
+[3172 - Suricata-Main] 2025-03-11 16:15:57 Notice: suricata: This is Suricata version 7.0.6 RELEASE running in SYSTEM mode
+[3172 - Suricata-Main] 2025-03-11 16:15:57 Info: cpu: CPUs/cores online: 8
+[3172 - Suricata-Main] 2025-03-11 16:15:57 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[3172 - Suricata-Main] 2025-03-11 16:15:57 Info: suricata: Setting engine mode to IDS mode by default
+[3172 - Suricata-Main] 2025-03-11 16:15:57 Info: exception-policy: master exception-policy set to: auto
+[11120 - Suricata-Main] 2025-03-11 16:18:15 Notice: suricata: This is Suricata version 7.0.6 RELEASE running in SYSTEM mode
+[11120 - Suricata-Main] 2025-03-11 16:18:15 Info: cpu: CPUs/cores online: 8
+[11120 - Suricata-Main] 2025-03-11 16:18:15 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[11120 - Suricata-Main] 2025-03-11 16:18:15 Info: suricata: Setting engine mode to IDS mode by default
+[11120 - Suricata-Main] 2025-03-11 16:18:15 Info: exception-policy: master exception-policy set to: auto
+[5132 - Suricata-Main] 2025-03-11 16:20:11 Notice: suricata: This is Suricata version 7.0.6 RELEASE running in SYSTEM mode
+[5132 - Suricata-Main] 2025-03-11 16:20:11 Info: cpu: CPUs/cores online: 8
+[5132 - Suricata-Main] 2025-03-11 16:20:11 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[5132 - Suricata-Main] 2025-03-11 16:20:11 Info: suricata: Setting engine mode to IDS mode by default
+[5132 - Suricata-Main] 2025-03-11 16:20:11 Info: exception-policy: master exception-policy set to: auto
+[14348 - Suricata-Main] 2025-03-13 14:57:36 Notice: suricata: This is Suricata version 7.0.6 RELEASE running in SYSTEM mode
+[14348 - Suricata-Main] 2025-03-13 14:57:36 Info: cpu: CPUs/cores online: 8
+[14348 - Suricata-Main] 2025-03-13 14:57:36 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[14348 - Suricata-Main] 2025-03-13 14:57:36 Info: suricata: Setting engine mode to IDS mode by default
+[14348 - Suricata-Main] 2025-03-13 14:57:36 Info: exception-policy: master exception-policy set to: auto
+[16364 - Suricata-Main] 2025-03-13 14:58:05 Notice: suricata: This is Suricata version 7.0.6 RELEASE running in SYSTEM mode
+[16364 - Suricata-Main] 2025-03-13 14:58:05 Info: cpu: CPUs/cores online: 8
+[16364 - Suricata-Main] 2025-03-13 14:58:05 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[16364 - Suricata-Main] 2025-03-13 14:58:05 Info: suricata: Setting engine mode to IDS mode by default
+[16364 - Suricata-Main] 2025-03-13 14:58:05 Info: exception-policy: master exception-policy set to: auto
+[18536 - Suricata-Main] 2025-03-13 15:01:36 Notice: suricata: This is Suricata version 7.0.6 RELEASE running in SYSTEM mode
+[18536 - Suricata-Main] 2025-03-13 15:01:36 Info: cpu: CPUs/cores online: 8
+[18536 - Suricata-Main] 2025-03-13 15:01:36 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18536 - Suricata-Main] 2025-03-13 15:01:36 Info: suricata: Setting engine mode to IDS mode by default
+[18536 - Suricata-Main] 2025-03-13 15:01:36 Info: exception-policy: master exception-policy set to: auto
+[19772 - Suricata-Main] 2025-03-13 15:01:59 Notice: suricata: This is Suricata version 7.0.6 RELEASE running in SYSTEM mode
+[19772 - Suricata-Main] 2025-03-13 15:01:59 Info: cpu: CPUs/cores online: 8
+[19772 - Suricata-Main] 2025-03-13 15:01:59 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19772 - Suricata-Main] 2025-03-13 15:01:59 Info: suricata: Setting engine mode to IDS mode by default
+[19772 - Suricata-Main] 2025-03-13 15:01:59 Info: exception-policy: master exception-policy set to: auto
+[23784 - Suricata-Main] 2025-03-14 18:36:24 Notice: suricata: This is Suricata version 7.0.6 RELEASE running in SYSTEM mode
+[23784 - Suricata-Main] 2025-03-14 18:36:24 Info: cpu: CPUs/cores online: 8
+[23784 - Suricata-Main] 2025-03-14 18:36:24 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23784 - Suricata-Main] 2025-03-14 18:36:24 Info: suricata: Setting engine mode to IDS mode by default
+[23784 - Suricata-Main] 2025-03-14 18:36:24 Info: exception-policy: master exception-policy set to: auto
+[3732 - Suricata-Main] 2025-03-14 18:57:58 Notice: suricata: This is Suricata version 7.0.6 RELEASE running in SYSTEM mode
+[3732 - Suricata-Main] 2025-03-14 18:57:58 Info: cpu: CPUs/cores online: 8
+[3732 - Suricata-Main] 2025-03-14 18:57:58 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[3732 - Suricata-Main] 2025-03-14 18:57:58 Info: suricata: Setting engine mode to IDS mode by default
+[3732 - Suricata-Main] 2025-03-14 18:57:58 Info: exception-policy: master exception-policy set to: auto
+[21212 - Suricata-Main] 2025-03-16 13:45:08 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21212 - Suricata-Main] 2025-03-16 13:45:08 Info: cpu: CPUs/cores online: 8
+[21212 - Suricata-Main] 2025-03-16 13:45:08 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21212 - Suricata-Main] 2025-03-16 13:45:08 Info: suricata: Setting engine mode to IDS mode by default
+[21212 - Suricata-Main] 2025-03-16 13:45:08 Info: exception-policy: master exception-policy set to: auto
+[21180 - Suricata-Main] 2025-03-16 14:02:21 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21180 - Suricata-Main] 2025-03-16 14:02:21 Info: cpu: CPUs/cores online: 8
+[21180 - Suricata-Main] 2025-03-16 14:02:21 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21180 - Suricata-Main] 2025-03-16 14:02:21 Info: suricata: Setting engine mode to IDS mode by default
+[21180 - Suricata-Main] 2025-03-16 14:02:21 Info: exception-policy: master exception-policy set to: auto
+[21892 - Suricata-Main] 2025-03-16 14:09:41 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21892 - Suricata-Main] 2025-03-16 14:09:41 Info: cpu: CPUs/cores online: 8
+[21892 - Suricata-Main] 2025-03-16 14:09:41 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21892 - Suricata-Main] 2025-03-16 14:09:41 Info: suricata: Setting engine mode to IDS mode by default
+[21892 - Suricata-Main] 2025-03-16 14:09:41 Info: exception-policy: master exception-policy set to: auto
+[20092 - Suricata-Main] 2025-03-16 14:43:36 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20092 - Suricata-Main] 2025-03-16 14:43:36 Info: cpu: CPUs/cores online: 8
+[20092 - Suricata-Main] 2025-03-16 14:43:36 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20092 - Suricata-Main] 2025-03-16 14:43:36 Info: suricata: Setting engine mode to IDS mode by default
+[20092 - Suricata-Main] 2025-03-16 14:43:36 Info: exception-policy: master exception-policy set to: auto
+[17568 - Suricata-Main] 2025-03-16 20:08:06 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17568 - Suricata-Main] 2025-03-16 20:08:06 Info: cpu: CPUs/cores online: 8
+[17568 - Suricata-Main] 2025-03-16 20:08:06 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17568 - Suricata-Main] 2025-03-16 20:08:06 Info: suricata: Setting engine mode to IDS mode by default
+[17568 - Suricata-Main] 2025-03-16 20:08:06 Info: exception-policy: master exception-policy set to: auto
+[19136 - Suricata-Main] 2025-03-16 20:37:59 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19136 - Suricata-Main] 2025-03-16 20:37:59 Info: cpu: CPUs/cores online: 8
+[19136 - Suricata-Main] 2025-03-16 20:37:59 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19136 - Suricata-Main] 2025-03-16 20:37:59 Info: suricata: Setting engine mode to IDS mode by default
+[19136 - Suricata-Main] 2025-03-16 20:37:59 Info: exception-policy: master exception-policy set to: auto
+[2828 - Suricata-Main] 2025-03-17 19:18:11 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[2828 - Suricata-Main] 2025-03-17 19:18:11 Info: cpu: CPUs/cores online: 8
+[2828 - Suricata-Main] 2025-03-17 19:18:11 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[2828 - Suricata-Main] 2025-03-17 19:18:11 Info: suricata: Setting engine mode to IDS mode by default
+[2828 - Suricata-Main] 2025-03-17 19:18:11 Info: exception-policy: master exception-policy set to: auto
+[18928 - Suricata-Main] 2025-03-18 13:09:52 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18928 - Suricata-Main] 2025-03-18 13:09:52 Info: cpu: CPUs/cores online: 8
+[18928 - Suricata-Main] 2025-03-18 13:09:52 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18928 - Suricata-Main] 2025-03-18 13:09:52 Info: suricata: Setting engine mode to IDS mode by default
+[18928 - Suricata-Main] 2025-03-18 13:09:52 Info: exception-policy: master exception-policy set to: auto
+[22672 - Suricata-Main] 2025-03-18 14:44:03 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22672 - Suricata-Main] 2025-03-18 14:44:03 Info: cpu: CPUs/cores online: 8
+[22672 - Suricata-Main] 2025-03-18 14:44:03 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22672 - Suricata-Main] 2025-03-18 14:44:03 Info: suricata: Setting engine mode to IDS mode by default
+[22672 - Suricata-Main] 2025-03-18 14:44:03 Info: exception-policy: master exception-policy set to: auto
+[23376 - Suricata-Main] 2025-03-18 14:58:31 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23376 - Suricata-Main] 2025-03-18 14:58:31 Info: cpu: CPUs/cores online: 8
+[23376 - Suricata-Main] 2025-03-18 14:58:31 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23376 - Suricata-Main] 2025-03-18 14:58:31 Info: suricata: Setting engine mode to IDS mode by default
+[23376 - Suricata-Main] 2025-03-18 14:58:31 Info: exception-policy: master exception-policy set to: auto
+[10472 - Suricata-Main] 2025-03-18 15:00:08 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[10472 - Suricata-Main] 2025-03-18 15:00:08 Info: cpu: CPUs/cores online: 8
+[10472 - Suricata-Main] 2025-03-18 15:00:08 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[10472 - Suricata-Main] 2025-03-18 15:00:08 Info: suricata: Setting engine mode to IDS mode by default
+[10472 - Suricata-Main] 2025-03-18 15:00:08 Info: exception-policy: master exception-policy set to: auto
+[20104 - Suricata-Main] 2025-03-18 15:47:30 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20104 - Suricata-Main] 2025-03-18 15:47:30 Info: cpu: CPUs/cores online: 8
+[20104 - Suricata-Main] 2025-03-18 15:47:30 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20104 - Suricata-Main] 2025-03-18 15:47:30 Info: suricata: Setting engine mode to IDS mode by default
+[20104 - Suricata-Main] 2025-03-18 15:47:30 Info: exception-policy: master exception-policy set to: auto
+[2116 - Suricata-Main] 2025-03-18 16:01:59 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[2116 - Suricata-Main] 2025-03-18 16:01:59 Info: cpu: CPUs/cores online: 8
+[2116 - Suricata-Main] 2025-03-18 16:01:59 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[2116 - Suricata-Main] 2025-03-18 16:01:59 Info: suricata: Setting engine mode to IDS mode by default
+[2116 - Suricata-Main] 2025-03-18 16:01:59 Info: exception-policy: master exception-policy set to: auto
+[22200 - Suricata-Main] 2025-03-18 16:28:29 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22200 - Suricata-Main] 2025-03-18 16:28:29 Info: cpu: CPUs/cores online: 8
+[22200 - Suricata-Main] 2025-03-18 16:28:29 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22200 - Suricata-Main] 2025-03-18 16:28:29 Info: suricata: Setting engine mode to IDS mode by default
+[22200 - Suricata-Main] 2025-03-18 16:28:29 Info: exception-policy: master exception-policy set to: auto
+[22244 - Suricata-Main] 2025-03-18 16:54:50 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22244 - Suricata-Main] 2025-03-18 16:54:50 Info: cpu: CPUs/cores online: 8
+[22244 - Suricata-Main] 2025-03-18 16:54:50 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22244 - Suricata-Main] 2025-03-18 16:54:50 Info: suricata: Setting engine mode to IDS mode by default
+[22244 - Suricata-Main] 2025-03-18 16:54:50 Info: exception-policy: master exception-policy set to: auto
+[3124 - Suricata-Main] 2025-03-18 17:08:47 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[3124 - Suricata-Main] 2025-03-18 17:08:47 Info: cpu: CPUs/cores online: 8
+[3124 - Suricata-Main] 2025-03-18 17:08:47 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[3124 - Suricata-Main] 2025-03-18 17:08:47 Info: suricata: Setting engine mode to IDS mode by default
+[3124 - Suricata-Main] 2025-03-18 17:08:47 Info: exception-policy: master exception-policy set to: auto
+[24600 - Suricata-Main] 2025-03-18 17:15:43 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24600 - Suricata-Main] 2025-03-18 17:15:43 Info: cpu: CPUs/cores online: 8
+[24600 - Suricata-Main] 2025-03-18 17:15:43 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24600 - Suricata-Main] 2025-03-18 17:15:43 Info: suricata: Setting engine mode to IDS mode by default
+[24600 - Suricata-Main] 2025-03-18 17:15:43 Info: exception-policy: master exception-policy set to: auto
+[23052 - Suricata-Main] 2025-03-18 17:27:35 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23052 - Suricata-Main] 2025-03-18 17:27:35 Info: cpu: CPUs/cores online: 8
+[23052 - Suricata-Main] 2025-03-18 17:27:35 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23052 - Suricata-Main] 2025-03-18 17:27:35 Info: suricata: Setting engine mode to IDS mode by default
+[23052 - Suricata-Main] 2025-03-18 17:27:35 Info: exception-policy: master exception-policy set to: auto
+[588 - Suricata-Main] 2025-03-18 17:46:41 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[588 - Suricata-Main] 2025-03-18 17:46:41 Info: cpu: CPUs/cores online: 8
+[588 - Suricata-Main] 2025-03-18 17:46:41 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[588 - Suricata-Main] 2025-03-18 17:46:41 Info: suricata: Setting engine mode to IDS mode by default
+[588 - Suricata-Main] 2025-03-18 17:46:41 Info: exception-policy: master exception-policy set to: auto
+[24780 - Suricata-Main] 2025-03-18 18:00:44 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24780 - Suricata-Main] 2025-03-18 18:00:44 Info: cpu: CPUs/cores online: 8
+[24780 - Suricata-Main] 2025-03-18 18:00:44 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24780 - Suricata-Main] 2025-03-18 18:00:44 Info: suricata: Setting engine mode to IDS mode by default
+[24780 - Suricata-Main] 2025-03-18 18:00:44 Info: exception-policy: master exception-policy set to: auto
+[19864 - Suricata-Main] 2025-03-18 18:18:31 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19864 - Suricata-Main] 2025-03-18 18:18:31 Info: cpu: CPUs/cores online: 8
+[19864 - Suricata-Main] 2025-03-18 18:18:31 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19864 - Suricata-Main] 2025-03-18 18:18:31 Info: suricata: Setting engine mode to IDS mode by default
+[19864 - Suricata-Main] 2025-03-18 18:18:31 Info: exception-policy: master exception-policy set to: auto
+[25884 - Suricata-Main] 2025-03-18 19:07:18 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25884 - Suricata-Main] 2025-03-18 19:07:18 Info: cpu: CPUs/cores online: 8
+[25884 - Suricata-Main] 2025-03-18 19:07:18 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25884 - Suricata-Main] 2025-03-18 19:07:18 Info: suricata: Setting engine mode to IDS mode by default
+[25884 - Suricata-Main] 2025-03-18 19:07:18 Info: exception-policy: master exception-policy set to: auto
+[22020 - Suricata-Main] 2025-03-18 19:21:12 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22020 - Suricata-Main] 2025-03-18 19:21:12 Info: cpu: CPUs/cores online: 8
+[22020 - Suricata-Main] 2025-03-18 19:21:12 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22020 - Suricata-Main] 2025-03-18 19:21:12 Info: suricata: Setting engine mode to IDS mode by default
+[22020 - Suricata-Main] 2025-03-18 19:21:12 Info: exception-policy: master exception-policy set to: auto
+[19832 - Suricata-Main] 2025-03-18 19:40:32 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19832 - Suricata-Main] 2025-03-18 19:40:32 Info: cpu: CPUs/cores online: 8
+[19832 - Suricata-Main] 2025-03-18 19:40:32 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19832 - Suricata-Main] 2025-03-18 19:40:32 Info: suricata: Setting engine mode to IDS mode by default
+[19832 - Suricata-Main] 2025-03-18 19:40:32 Info: exception-policy: master exception-policy set to: auto
+[20916 - Suricata-Main] 2025-03-18 19:58:51 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20916 - Suricata-Main] 2025-03-18 19:58:51 Info: cpu: CPUs/cores online: 8
+[20916 - Suricata-Main] 2025-03-18 19:58:51 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20916 - Suricata-Main] 2025-03-18 19:58:51 Info: suricata: Setting engine mode to IDS mode by default
+[20916 - Suricata-Main] 2025-03-18 19:58:51 Info: exception-policy: master exception-policy set to: auto
+[7068 - Suricata-Main] 2025-03-18 20:37:51 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[7068 - Suricata-Main] 2025-03-18 20:37:51 Info: cpu: CPUs/cores online: 8
+[7068 - Suricata-Main] 2025-03-18 20:37:51 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[7068 - Suricata-Main] 2025-03-18 20:37:51 Info: suricata: Setting engine mode to IDS mode by default
+[7068 - Suricata-Main] 2025-03-18 20:37:51 Info: exception-policy: master exception-policy set to: auto
+[22796 - Suricata-Main] 2025-03-20 12:39:39 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22796 - Suricata-Main] 2025-03-20 12:39:39 Info: cpu: CPUs/cores online: 8
+[22796 - Suricata-Main] 2025-03-20 12:39:39 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22796 - Suricata-Main] 2025-03-20 12:39:39 Info: suricata: Setting engine mode to IDS mode by default
+[22796 - Suricata-Main] 2025-03-20 12:39:39 Info: exception-policy: master exception-policy set to: auto
+[22308 - Suricata-Main] 2025-03-20 12:51:06 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22308 - Suricata-Main] 2025-03-20 12:51:06 Info: cpu: CPUs/cores online: 8
+[22308 - Suricata-Main] 2025-03-20 12:51:06 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22308 - Suricata-Main] 2025-03-20 12:51:06 Info: suricata: Setting engine mode to IDS mode by default
+[22308 - Suricata-Main] 2025-03-20 12:51:06 Info: exception-policy: master exception-policy set to: auto
+[26660 - Suricata-Main] 2025-03-20 23:56:48 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[26660 - Suricata-Main] 2025-03-20 23:56:48 Info: cpu: CPUs/cores online: 8
+[26660 - Suricata-Main] 2025-03-20 23:56:48 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[26660 - Suricata-Main] 2025-03-20 23:56:48 Info: suricata: Setting engine mode to IDS mode by default
+[26660 - Suricata-Main] 2025-03-20 23:56:48 Info: exception-policy: master exception-policy set to: auto
+[1388 - Suricata-Main] 2025-03-21 00:12:25 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[1388 - Suricata-Main] 2025-03-21 00:12:25 Info: cpu: CPUs/cores online: 8
+[1388 - Suricata-Main] 2025-03-21 00:12:25 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[1388 - Suricata-Main] 2025-03-21 00:12:25 Info: suricata: Setting engine mode to IDS mode by default
+[1388 - Suricata-Main] 2025-03-21 00:12:25 Info: exception-policy: master exception-policy set to: auto
+[16788 - Suricata-Main] 2025-03-21 00:17:05 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[16788 - Suricata-Main] 2025-03-21 00:17:05 Info: cpu: CPUs/cores online: 8
+[16788 - Suricata-Main] 2025-03-21 00:17:05 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[16788 - Suricata-Main] 2025-03-21 00:17:05 Info: suricata: Setting engine mode to IDS mode by default
+[16788 - Suricata-Main] 2025-03-21 00:17:05 Info: exception-policy: master exception-policy set to: auto
+[26560 - Suricata-Main] 2025-03-21 00:39:47 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[26560 - Suricata-Main] 2025-03-21 00:39:47 Info: cpu: CPUs/cores online: 8
+[26560 - Suricata-Main] 2025-03-21 00:39:47 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[26560 - Suricata-Main] 2025-03-21 00:39:47 Info: suricata: Setting engine mode to IDS mode by default
+[26560 - Suricata-Main] 2025-03-21 00:39:47 Info: exception-policy: master exception-policy set to: auto
+[22952 - Suricata-Main] 2025-03-21 00:47:45 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22952 - Suricata-Main] 2025-03-21 00:47:45 Info: cpu: CPUs/cores online: 8
+[22952 - Suricata-Main] 2025-03-21 00:47:45 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22952 - Suricata-Main] 2025-03-21 00:47:45 Info: suricata: Setting engine mode to IDS mode by default
+[22952 - Suricata-Main] 2025-03-21 00:47:45 Info: exception-policy: master exception-policy set to: auto
+[18404 - Suricata-Main] 2025-03-21 00:50:05 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18404 - Suricata-Main] 2025-03-21 00:50:05 Info: cpu: CPUs/cores online: 8
+[18404 - Suricata-Main] 2025-03-21 00:50:05 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18404 - Suricata-Main] 2025-03-21 00:50:05 Info: suricata: Setting engine mode to IDS mode by default
+[18404 - Suricata-Main] 2025-03-21 00:50:05 Info: exception-policy: master exception-policy set to: auto
+[19648 - Suricata-Main] 2025-03-21 00:51:09 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19648 - Suricata-Main] 2025-03-21 00:51:09 Info: cpu: CPUs/cores online: 8
+[19648 - Suricata-Main] 2025-03-21 00:51:09 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19648 - Suricata-Main] 2025-03-21 00:51:09 Info: suricata: Setting engine mode to IDS mode by default
+[19648 - Suricata-Main] 2025-03-21 00:51:09 Info: exception-policy: master exception-policy set to: auto
+[18856 - Suricata-Main] 2025-03-21 01:13:44 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18856 - Suricata-Main] 2025-03-21 01:13:44 Info: cpu: CPUs/cores online: 8
+[18856 - Suricata-Main] 2025-03-21 01:13:44 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18856 - Suricata-Main] 2025-03-21 01:13:44 Info: suricata: Setting engine mode to IDS mode by default
+[18856 - Suricata-Main] 2025-03-21 01:13:44 Info: exception-policy: master exception-policy set to: auto
+[18396 - Suricata-Main] 2025-03-21 01:24:16 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18396 - Suricata-Main] 2025-03-21 01:24:16 Info: cpu: CPUs/cores online: 8
+[18396 - Suricata-Main] 2025-03-21 01:24:16 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18396 - Suricata-Main] 2025-03-21 01:24:16 Info: suricata: Setting engine mode to IDS mode by default
+[18396 - Suricata-Main] 2025-03-21 01:24:16 Info: exception-policy: master exception-policy set to: auto
+[19756 - Suricata-Main] 2025-03-21 01:33:55 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19756 - Suricata-Main] 2025-03-21 01:33:55 Info: cpu: CPUs/cores online: 8
+[19756 - Suricata-Main] 2025-03-21 01:33:55 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19756 - Suricata-Main] 2025-03-21 01:33:55 Info: suricata: Setting engine mode to IDS mode by default
+[19756 - Suricata-Main] 2025-03-21 01:33:55 Info: exception-policy: master exception-policy set to: auto
+[26492 - Suricata-Main] 2025-03-21 01:38:53 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[26492 - Suricata-Main] 2025-03-21 01:38:53 Info: cpu: CPUs/cores online: 8
+[26492 - Suricata-Main] 2025-03-21 01:38:53 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[26492 - Suricata-Main] 2025-03-21 01:38:53 Info: suricata: Setting engine mode to IDS mode by default
+[26492 - Suricata-Main] 2025-03-21 01:38:53 Info: exception-policy: master exception-policy set to: auto
+[2324 - Suricata-Main] 2025-03-21 01:48:29 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[2324 - Suricata-Main] 2025-03-21 01:48:29 Info: cpu: CPUs/cores online: 8
+[2324 - Suricata-Main] 2025-03-21 01:48:29 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[2324 - Suricata-Main] 2025-03-21 01:48:29 Info: suricata: Setting engine mode to IDS mode by default
+[2324 - Suricata-Main] 2025-03-21 01:48:29 Info: exception-policy: master exception-policy set to: auto
+[27432 - Suricata-Main] 2025-03-21 02:20:34 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[27432 - Suricata-Main] 2025-03-21 02:20:34 Info: cpu: CPUs/cores online: 8
+[27432 - Suricata-Main] 2025-03-21 02:20:34 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[27432 - Suricata-Main] 2025-03-21 02:20:34 Info: suricata: Setting engine mode to IDS mode by default
+[27432 - Suricata-Main] 2025-03-21 02:20:34 Info: exception-policy: master exception-policy set to: auto
+[21896 - Suricata-Main] 2025-03-21 02:32:03 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21896 - Suricata-Main] 2025-03-21 02:32:03 Info: cpu: CPUs/cores online: 8
+[21896 - Suricata-Main] 2025-03-21 02:32:03 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21896 - Suricata-Main] 2025-03-21 02:32:03 Info: suricata: Setting engine mode to IDS mode by default
+[21896 - Suricata-Main] 2025-03-21 02:32:03 Info: exception-policy: master exception-policy set to: auto
+[4732 - Suricata-Main] 2025-03-21 15:43:21 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[4732 - Suricata-Main] 2025-03-21 15:43:21 Info: cpu: CPUs/cores online: 8
+[4732 - Suricata-Main] 2025-03-21 15:43:21 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[4732 - Suricata-Main] 2025-03-21 15:43:21 Info: suricata: Setting engine mode to IDS mode by default
+[4732 - Suricata-Main] 2025-03-21 15:43:21 Info: exception-policy: master exception-policy set to: auto
+[15700 - Suricata-Main] 2025-03-21 15:43:45 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[15700 - Suricata-Main] 2025-03-21 15:43:45 Info: cpu: CPUs/cores online: 8
+[15700 - Suricata-Main] 2025-03-21 15:43:45 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[15700 - Suricata-Main] 2025-03-21 15:43:45 Info: suricata: Setting engine mode to IDS mode by default
+[15700 - Suricata-Main] 2025-03-21 15:43:45 Info: exception-policy: master exception-policy set to: auto
+[18396 - Suricata-Main] 2025-03-21 15:59:30 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18396 - Suricata-Main] 2025-03-21 15:59:30 Info: cpu: CPUs/cores online: 8
+[18396 - Suricata-Main] 2025-03-21 15:59:30 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18396 - Suricata-Main] 2025-03-21 15:59:30 Info: suricata: Setting engine mode to IDS mode by default
+[18396 - Suricata-Main] 2025-03-21 15:59:30 Info: exception-policy: master exception-policy set to: auto
+[17432 - Suricata-Main] 2025-03-21 16:29:08 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17432 - Suricata-Main] 2025-03-21 16:29:08 Info: cpu: CPUs/cores online: 8
+[17432 - Suricata-Main] 2025-03-21 16:29:08 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17432 - Suricata-Main] 2025-03-21 16:29:08 Info: suricata: Setting engine mode to IDS mode by default
+[17432 - Suricata-Main] 2025-03-21 16:29:08 Info: exception-policy: master exception-policy set to: auto
+[18508 - Suricata-Main] 2025-03-21 16:33:26 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18508 - Suricata-Main] 2025-03-21 16:33:26 Info: cpu: CPUs/cores online: 8
+[18508 - Suricata-Main] 2025-03-21 16:33:26 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18508 - Suricata-Main] 2025-03-21 16:33:26 Info: suricata: Setting engine mode to IDS mode by default
+[18508 - Suricata-Main] 2025-03-21 16:33:26 Info: exception-policy: master exception-policy set to: auto
+[10352 - Suricata-Main] 2025-03-21 16:34:13 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[10352 - Suricata-Main] 2025-03-21 16:34:13 Info: cpu: CPUs/cores online: 8
+[10352 - Suricata-Main] 2025-03-21 16:34:13 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[10352 - Suricata-Main] 2025-03-21 16:34:13 Info: suricata: Setting engine mode to IDS mode by default
+[10352 - Suricata-Main] 2025-03-21 16:34:13 Info: exception-policy: master exception-policy set to: auto
+[20936 - Suricata-Main] 2025-03-21 16:36:21 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20936 - Suricata-Main] 2025-03-21 16:36:21 Info: cpu: CPUs/cores online: 8
+[20936 - Suricata-Main] 2025-03-21 16:36:21 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20936 - Suricata-Main] 2025-03-21 16:36:21 Info: suricata: Setting engine mode to IDS mode by default
+[20936 - Suricata-Main] 2025-03-21 16:36:21 Info: exception-policy: master exception-policy set to: auto
+[17892 - Suricata-Main] 2025-03-21 16:53:05 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17892 - Suricata-Main] 2025-03-21 16:53:05 Info: cpu: CPUs/cores online: 8
+[17892 - Suricata-Main] 2025-03-21 16:53:05 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17892 - Suricata-Main] 2025-03-21 16:53:05 Info: suricata: Setting engine mode to IDS mode by default
+[17892 - Suricata-Main] 2025-03-21 16:53:05 Info: exception-policy: master exception-policy set to: auto
+[4512 - Suricata-Main] 2025-03-21 16:55:42 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[4512 - Suricata-Main] 2025-03-21 16:55:42 Info: cpu: CPUs/cores online: 8
+[4512 - Suricata-Main] 2025-03-21 16:55:42 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[4512 - Suricata-Main] 2025-03-21 16:55:42 Info: suricata: Setting engine mode to IDS mode by default
+[4512 - Suricata-Main] 2025-03-21 16:55:42 Info: exception-policy: master exception-policy set to: auto
+[20644 - Suricata-Main] 2025-03-21 17:41:43 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20644 - Suricata-Main] 2025-03-21 17:41:43 Info: cpu: CPUs/cores online: 8
+[20644 - Suricata-Main] 2025-03-21 17:41:43 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20644 - Suricata-Main] 2025-03-21 17:41:43 Info: suricata: Setting engine mode to IDS mode by default
+[20644 - Suricata-Main] 2025-03-21 17:41:43 Info: exception-policy: master exception-policy set to: auto
+[19388 - Suricata-Main] 2025-03-21 17:42:26 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19388 - Suricata-Main] 2025-03-21 17:42:26 Info: cpu: CPUs/cores online: 8
+[19388 - Suricata-Main] 2025-03-21 17:42:26 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19388 - Suricata-Main] 2025-03-21 17:42:26 Info: suricata: Setting engine mode to IDS mode by default
+[19388 - Suricata-Main] 2025-03-21 17:42:26 Info: exception-policy: master exception-policy set to: auto
+[1656 - Suricata-Main] 2025-03-21 18:11:22 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[1656 - Suricata-Main] 2025-03-21 18:11:22 Info: cpu: CPUs/cores online: 8
+[1656 - Suricata-Main] 2025-03-21 18:11:22 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[1656 - Suricata-Main] 2025-03-21 18:11:22 Info: suricata: Setting engine mode to IDS mode by default
+[1656 - Suricata-Main] 2025-03-21 18:11:22 Info: exception-policy: master exception-policy set to: auto
+[2540 - Suricata-Main] 2025-03-21 18:12:27 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[2540 - Suricata-Main] 2025-03-21 18:12:27 Info: cpu: CPUs/cores online: 8
+[2540 - Suricata-Main] 2025-03-21 18:12:27 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[2540 - Suricata-Main] 2025-03-21 18:12:27 Info: suricata: Setting engine mode to IDS mode by default
+[2540 - Suricata-Main] 2025-03-21 18:12:27 Info: exception-policy: master exception-policy set to: auto
+[4532 - Suricata-Main] 2025-03-21 18:13:27 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[4532 - Suricata-Main] 2025-03-21 18:13:27 Info: cpu: CPUs/cores online: 8
+[4532 - Suricata-Main] 2025-03-21 18:13:27 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[4532 - Suricata-Main] 2025-03-21 18:13:27 Info: suricata: Setting engine mode to IDS mode by default
+[4532 - Suricata-Main] 2025-03-21 18:13:27 Info: exception-policy: master exception-policy set to: auto
+[18344 - Suricata-Main] 2025-03-21 18:39:16 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18344 - Suricata-Main] 2025-03-21 18:39:16 Info: cpu: CPUs/cores online: 8
+[18344 - Suricata-Main] 2025-03-21 18:39:16 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18344 - Suricata-Main] 2025-03-21 18:39:16 Info: suricata: Setting engine mode to IDS mode by default
+[18344 - Suricata-Main] 2025-03-21 18:39:16 Info: exception-policy: master exception-policy set to: auto
+[17416 - Suricata-Main] 2025-03-21 18:40:00 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17416 - Suricata-Main] 2025-03-21 18:40:00 Info: cpu: CPUs/cores online: 8
+[17416 - Suricata-Main] 2025-03-21 18:40:00 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17416 - Suricata-Main] 2025-03-21 18:40:00 Info: suricata: Setting engine mode to IDS mode by default
+[17416 - Suricata-Main] 2025-03-21 18:40:00 Info: exception-policy: master exception-policy set to: auto
+[21336 - Suricata-Main] 2025-03-21 19:45:39 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21336 - Suricata-Main] 2025-03-21 19:45:39 Info: cpu: CPUs/cores online: 8
+[21336 - Suricata-Main] 2025-03-21 19:45:39 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21336 - Suricata-Main] 2025-03-21 19:45:39 Info: suricata: Setting engine mode to IDS mode by default
+[21336 - Suricata-Main] 2025-03-21 19:45:39 Info: exception-policy: master exception-policy set to: auto
+[2696 - Suricata-Main] 2025-03-21 19:49:02 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[2696 - Suricata-Main] 2025-03-21 19:49:02 Info: cpu: CPUs/cores online: 8
+[2696 - Suricata-Main] 2025-03-21 19:49:02 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[2696 - Suricata-Main] 2025-03-21 19:49:02 Info: suricata: Setting engine mode to IDS mode by default
+[2696 - Suricata-Main] 2025-03-21 19:49:02 Info: exception-policy: master exception-policy set to: auto
+[5732 - Suricata-Main] 2025-03-21 19:55:36 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[5732 - Suricata-Main] 2025-03-21 19:55:36 Info: cpu: CPUs/cores online: 8
+[5732 - Suricata-Main] 2025-03-21 19:55:36 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[5732 - Suricata-Main] 2025-03-21 19:55:36 Info: suricata: Setting engine mode to IDS mode by default
+[5732 - Suricata-Main] 2025-03-21 19:55:36 Info: exception-policy: master exception-policy set to: auto
+[22608 - Suricata-Main] 2025-03-21 20:03:25 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22608 - Suricata-Main] 2025-03-21 20:03:25 Info: cpu: CPUs/cores online: 8
+[22608 - Suricata-Main] 2025-03-21 20:03:25 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22608 - Suricata-Main] 2025-03-21 20:03:25 Info: suricata: Setting engine mode to IDS mode by default
+[22608 - Suricata-Main] 2025-03-21 20:03:25 Info: exception-policy: master exception-policy set to: auto
+[5200 - Suricata-Main] 2025-03-21 20:04:04 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[5200 - Suricata-Main] 2025-03-21 20:04:04 Info: cpu: CPUs/cores online: 8
+[5200 - Suricata-Main] 2025-03-21 20:04:04 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[5200 - Suricata-Main] 2025-03-21 20:04:04 Info: suricata: Setting engine mode to IDS mode by default
+[5200 - Suricata-Main] 2025-03-21 20:04:04 Info: exception-policy: master exception-policy set to: auto
+[2808 - Suricata-Main] 2025-03-21 21:15:35 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[2808 - Suricata-Main] 2025-03-21 21:15:35 Info: cpu: CPUs/cores online: 8
+[2808 - Suricata-Main] 2025-03-21 21:15:35 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[2808 - Suricata-Main] 2025-03-21 21:15:35 Info: suricata: Setting engine mode to IDS mode by default
+[2808 - Suricata-Main] 2025-03-21 21:15:35 Info: exception-policy: master exception-policy set to: auto
+[14016 - Suricata-Main] 2025-03-21 21:16:30 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[14016 - Suricata-Main] 2025-03-21 21:16:30 Info: cpu: CPUs/cores online: 8
+[14016 - Suricata-Main] 2025-03-21 21:16:30 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[14016 - Suricata-Main] 2025-03-21 21:16:30 Info: suricata: Setting engine mode to IDS mode by default
+[14016 - Suricata-Main] 2025-03-21 21:16:30 Info: exception-policy: master exception-policy set to: auto
+[976 - Suricata-Main] 2025-03-21 21:21:10 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[976 - Suricata-Main] 2025-03-21 21:21:10 Info: cpu: CPUs/cores online: 8
+[976 - Suricata-Main] 2025-03-21 21:21:10 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[976 - Suricata-Main] 2025-03-21 21:21:10 Info: suricata: Setting engine mode to IDS mode by default
+[976 - Suricata-Main] 2025-03-21 21:21:10 Info: exception-policy: master exception-policy set to: auto
+[27480 - Suricata-Main] 2025-03-21 22:33:13 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[27480 - Suricata-Main] 2025-03-21 22:33:13 Info: cpu: CPUs/cores online: 8
+[27480 - Suricata-Main] 2025-03-21 22:33:13 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[27480 - Suricata-Main] 2025-03-21 22:33:13 Info: suricata: Setting engine mode to IDS mode by default
+[27480 - Suricata-Main] 2025-03-21 22:33:13 Info: exception-policy: master exception-policy set to: auto
+[17792 - Suricata-Main] 2025-03-22 00:04:28 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17792 - Suricata-Main] 2025-03-22 00:04:28 Info: cpu: CPUs/cores online: 8
+[17792 - Suricata-Main] 2025-03-22 00:04:28 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17792 - Suricata-Main] 2025-03-22 00:04:28 Info: suricata: Setting engine mode to IDS mode by default
+[17792 - Suricata-Main] 2025-03-22 00:04:28 Info: exception-policy: master exception-policy set to: auto
+[25304 - Suricata-Main] 2025-03-22 00:05:04 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25304 - Suricata-Main] 2025-03-22 00:05:04 Info: cpu: CPUs/cores online: 8
+[25304 - Suricata-Main] 2025-03-22 00:05:04 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25304 - Suricata-Main] 2025-03-22 00:05:04 Info: suricata: Setting engine mode to IDS mode by default
+[25304 - Suricata-Main] 2025-03-22 00:05:04 Info: exception-policy: master exception-policy set to: auto
+[26588 - Suricata-Main] 2025-03-22 00:17:49 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[26588 - Suricata-Main] 2025-03-22 00:17:49 Info: cpu: CPUs/cores online: 8
+[26588 - Suricata-Main] 2025-03-22 00:17:49 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[26588 - Suricata-Main] 2025-03-22 00:17:49 Info: suricata: Setting engine mode to IDS mode by default
+[26588 - Suricata-Main] 2025-03-22 00:17:49 Info: exception-policy: master exception-policy set to: auto
+[21320 - Suricata-Main] 2025-03-22 00:28:38 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21320 - Suricata-Main] 2025-03-22 00:28:38 Info: cpu: CPUs/cores online: 8
+[21320 - Suricata-Main] 2025-03-22 00:28:38 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21320 - Suricata-Main] 2025-03-22 00:28:38 Info: suricata: Setting engine mode to IDS mode by default
+[21320 - Suricata-Main] 2025-03-22 00:28:38 Info: exception-policy: master exception-policy set to: auto
+[18168 - Suricata-Main] 2025-03-22 00:40:48 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18168 - Suricata-Main] 2025-03-22 00:40:48 Info: cpu: CPUs/cores online: 8
+[18168 - Suricata-Main] 2025-03-22 00:40:48 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18168 - Suricata-Main] 2025-03-22 00:40:48 Info: suricata: Setting engine mode to IDS mode by default
+[18168 - Suricata-Main] 2025-03-22 00:40:48 Info: exception-policy: master exception-policy set to: auto
+[5668 - Suricata-Main] 2025-03-22 00:46:52 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[5668 - Suricata-Main] 2025-03-22 00:46:52 Info: cpu: CPUs/cores online: 8
+[5668 - Suricata-Main] 2025-03-22 00:46:52 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[5668 - Suricata-Main] 2025-03-22 00:46:52 Info: suricata: Setting engine mode to IDS mode by default
+[5668 - Suricata-Main] 2025-03-22 00:46:52 Info: exception-policy: master exception-policy set to: auto
+[24664 - Suricata-Main] 2025-03-22 00:50:55 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24664 - Suricata-Main] 2025-03-22 00:50:55 Info: cpu: CPUs/cores online: 8
+[24664 - Suricata-Main] 2025-03-22 00:50:55 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24664 - Suricata-Main] 2025-03-22 00:50:55 Info: suricata: Setting engine mode to IDS mode by default
+[24664 - Suricata-Main] 2025-03-22 00:50:55 Info: exception-policy: master exception-policy set to: auto
+[27188 - Suricata-Main] 2025-03-22 00:51:44 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[27188 - Suricata-Main] 2025-03-22 00:51:44 Info: cpu: CPUs/cores online: 8
+[27188 - Suricata-Main] 2025-03-22 00:51:44 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[27188 - Suricata-Main] 2025-03-22 00:51:44 Info: suricata: Setting engine mode to IDS mode by default
+[27188 - Suricata-Main] 2025-03-22 00:51:44 Info: exception-policy: master exception-policy set to: auto
+[23064 - Suricata-Main] 2025-03-22 00:52:32 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23064 - Suricata-Main] 2025-03-22 00:52:32 Info: cpu: CPUs/cores online: 8
+[23064 - Suricata-Main] 2025-03-22 00:52:32 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23064 - Suricata-Main] 2025-03-22 00:52:32 Info: suricata: Setting engine mode to IDS mode by default
+[23064 - Suricata-Main] 2025-03-22 00:52:32 Info: exception-policy: master exception-policy set to: auto
+[11196 - Suricata-Main] 2025-03-22 00:54:03 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[11196 - Suricata-Main] 2025-03-22 00:54:03 Info: cpu: CPUs/cores online: 8
+[11196 - Suricata-Main] 2025-03-22 00:54:03 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[11196 - Suricata-Main] 2025-03-22 00:54:03 Info: suricata: Setting engine mode to IDS mode by default
+[11196 - Suricata-Main] 2025-03-22 00:54:03 Info: exception-policy: master exception-policy set to: auto
+[27112 - Suricata-Main] 2025-03-22 00:55:20 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[27112 - Suricata-Main] 2025-03-22 00:55:20 Info: cpu: CPUs/cores online: 8
+[27112 - Suricata-Main] 2025-03-22 00:55:20 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[27112 - Suricata-Main] 2025-03-22 00:55:20 Info: suricata: Setting engine mode to IDS mode by default
+[27112 - Suricata-Main] 2025-03-22 00:55:20 Info: exception-policy: master exception-policy set to: auto
+[4116 - Suricata-Main] 2025-03-23 13:56:40 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[4116 - Suricata-Main] 2025-03-23 13:56:40 Info: cpu: CPUs/cores online: 8
+[4116 - Suricata-Main] 2025-03-23 13:56:40 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[4116 - Suricata-Main] 2025-03-23 13:56:40 Info: suricata: Setting engine mode to IDS mode by default
+[4116 - Suricata-Main] 2025-03-23 13:56:40 Info: exception-policy: master exception-policy set to: auto
+[8656 - Suricata-Main] 2025-03-23 14:04:51 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[8656 - Suricata-Main] 2025-03-23 14:04:51 Info: cpu: CPUs/cores online: 8
+[8656 - Suricata-Main] 2025-03-23 14:04:51 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[8656 - Suricata-Main] 2025-03-23 14:04:51 Info: suricata: Setting engine mode to IDS mode by default
+[8656 - Suricata-Main] 2025-03-23 14:04:51 Info: exception-policy: master exception-policy set to: auto
+[10228 - Suricata-Main] 2025-03-23 14:25:09 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[10228 - Suricata-Main] 2025-03-23 14:25:09 Info: cpu: CPUs/cores online: 8
+[10228 - Suricata-Main] 2025-03-23 14:25:09 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[10228 - Suricata-Main] 2025-03-23 14:25:09 Info: suricata: Setting engine mode to IDS mode by default
+[10228 - Suricata-Main] 2025-03-23 14:25:09 Info: exception-policy: master exception-policy set to: auto
+[18008 - Suricata-Main] 2025-03-23 14:31:54 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18008 - Suricata-Main] 2025-03-23 14:31:54 Info: cpu: CPUs/cores online: 8
+[18008 - Suricata-Main] 2025-03-23 14:31:54 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18008 - Suricata-Main] 2025-03-23 14:31:54 Info: suricata: Setting engine mode to IDS mode by default
+[18008 - Suricata-Main] 2025-03-23 14:31:54 Info: exception-policy: master exception-policy set to: auto
+[21232 - Suricata-Main] 2025-03-23 14:39:10 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21232 - Suricata-Main] 2025-03-23 14:39:10 Info: cpu: CPUs/cores online: 8
+[21232 - Suricata-Main] 2025-03-23 14:39:10 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21232 - Suricata-Main] 2025-03-23 14:39:10 Info: suricata: Setting engine mode to IDS mode by default
+[21232 - Suricata-Main] 2025-03-23 14:39:10 Info: exception-policy: master exception-policy set to: auto
+[16988 - Suricata-Main] 2025-03-23 14:39:54 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[16988 - Suricata-Main] 2025-03-23 14:39:54 Info: cpu: CPUs/cores online: 8
+[16988 - Suricata-Main] 2025-03-23 14:39:54 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[16988 - Suricata-Main] 2025-03-23 14:39:54 Info: suricata: Setting engine mode to IDS mode by default
+[16988 - Suricata-Main] 2025-03-23 14:39:54 Info: exception-policy: master exception-policy set to: auto
+[19996 - Suricata-Main] 2025-03-23 14:46:42 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19996 - Suricata-Main] 2025-03-23 14:46:42 Info: cpu: CPUs/cores online: 8
+[19996 - Suricata-Main] 2025-03-23 14:46:42 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19996 - Suricata-Main] 2025-03-23 14:46:42 Info: suricata: Setting engine mode to IDS mode by default
+[19996 - Suricata-Main] 2025-03-23 14:46:42 Info: exception-policy: master exception-policy set to: auto
+[22476 - Suricata-Main] 2025-03-23 15:02:36 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22476 - Suricata-Main] 2025-03-23 15:02:36 Info: cpu: CPUs/cores online: 8
+[22476 - Suricata-Main] 2025-03-23 15:02:36 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22476 - Suricata-Main] 2025-03-23 15:02:36 Info: suricata: Setting engine mode to IDS mode by default
+[22476 - Suricata-Main] 2025-03-23 15:02:36 Info: exception-policy: master exception-policy set to: auto
+[9488 - Suricata-Main] 2025-03-23 15:06:36 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[9488 - Suricata-Main] 2025-03-23 15:06:36 Info: cpu: CPUs/cores online: 8
+[9488 - Suricata-Main] 2025-03-23 15:06:36 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[9488 - Suricata-Main] 2025-03-23 15:06:36 Info: suricata: Setting engine mode to IDS mode by default
+[9488 - Suricata-Main] 2025-03-23 15:06:36 Info: exception-policy: master exception-policy set to: auto
+[22460 - Suricata-Main] 2025-03-23 15:37:55 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22460 - Suricata-Main] 2025-03-23 15:37:55 Info: cpu: CPUs/cores online: 8
+[22460 - Suricata-Main] 2025-03-23 15:37:55 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22460 - Suricata-Main] 2025-03-23 15:37:55 Info: suricata: Setting engine mode to IDS mode by default
+[22460 - Suricata-Main] 2025-03-23 15:37:55 Info: exception-policy: master exception-policy set to: auto
+[19012 - Suricata-Main] 2025-03-23 15:44:43 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19012 - Suricata-Main] 2025-03-23 15:44:43 Info: cpu: CPUs/cores online: 8
+[19012 - Suricata-Main] 2025-03-23 15:44:43 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19012 - Suricata-Main] 2025-03-23 15:44:43 Info: suricata: Setting engine mode to IDS mode by default
+[19012 - Suricata-Main] 2025-03-23 15:44:43 Info: exception-policy: master exception-policy set to: auto
+[19752 - Suricata-Main] 2025-03-23 16:26:16 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19752 - Suricata-Main] 2025-03-23 16:26:16 Info: cpu: CPUs/cores online: 8
+[19752 - Suricata-Main] 2025-03-23 16:26:16 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19752 - Suricata-Main] 2025-03-23 16:26:16 Info: suricata: Setting engine mode to IDS mode by default
+[19752 - Suricata-Main] 2025-03-23 16:26:16 Info: exception-policy: master exception-policy set to: auto
+[22052 - Suricata-Main] 2025-03-23 16:27:09 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22052 - Suricata-Main] 2025-03-23 16:27:09 Info: cpu: CPUs/cores online: 8
+[22052 - Suricata-Main] 2025-03-23 16:27:09 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22052 - Suricata-Main] 2025-03-23 16:27:09 Info: suricata: Setting engine mode to IDS mode by default
+[22052 - Suricata-Main] 2025-03-23 16:27:09 Info: exception-policy: master exception-policy set to: auto
+[17860 - Suricata-Main] 2025-03-23 16:28:31 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17860 - Suricata-Main] 2025-03-23 16:28:31 Info: cpu: CPUs/cores online: 8
+[17860 - Suricata-Main] 2025-03-23 16:28:31 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17860 - Suricata-Main] 2025-03-23 16:28:31 Info: suricata: Setting engine mode to IDS mode by default
+[17860 - Suricata-Main] 2025-03-23 16:28:31 Info: exception-policy: master exception-policy set to: auto
+[25868 - Suricata-Main] 2025-03-24 15:01:22 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25868 - Suricata-Main] 2025-03-24 15:01:22 Info: cpu: CPUs/cores online: 8
+[25868 - Suricata-Main] 2025-03-24 15:01:22 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25868 - Suricata-Main] 2025-03-24 15:01:22 Info: suricata: Setting engine mode to IDS mode by default
+[25868 - Suricata-Main] 2025-03-24 15:01:22 Info: exception-policy: master exception-policy set to: auto
+[25384 - Suricata-Main] 2025-03-24 16:26:32 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25384 - Suricata-Main] 2025-03-24 16:26:32 Info: cpu: CPUs/cores online: 8
+[25384 - Suricata-Main] 2025-03-24 16:26:32 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25384 - Suricata-Main] 2025-03-24 16:26:32 Info: suricata: Setting engine mode to IDS mode by default
+[25384 - Suricata-Main] 2025-03-24 16:26:32 Info: exception-policy: master exception-policy set to: auto
+[28024 - Suricata-Main] 2025-03-24 17:44:17 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[28024 - Suricata-Main] 2025-03-24 17:44:17 Info: cpu: CPUs/cores online: 8
+[28024 - Suricata-Main] 2025-03-24 17:44:17 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[28024 - Suricata-Main] 2025-03-24 17:44:17 Info: suricata: Setting engine mode to IDS mode by default
+[28024 - Suricata-Main] 2025-03-24 17:44:17 Info: exception-policy: master exception-policy set to: auto
+[10132 - Suricata-Main] 2025-03-24 17:56:26 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[10132 - Suricata-Main] 2025-03-24 17:56:26 Info: cpu: CPUs/cores online: 8
+[10132 - Suricata-Main] 2025-03-24 17:56:26 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[10132 - Suricata-Main] 2025-03-24 17:56:26 Info: suricata: Setting engine mode to IDS mode by default
+[10132 - Suricata-Main] 2025-03-24 17:56:26 Info: exception-policy: master exception-policy set to: auto
+[28488 - Suricata-Main] 2025-03-24 17:56:59 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[28488 - Suricata-Main] 2025-03-24 17:56:59 Info: cpu: CPUs/cores online: 8
+[28488 - Suricata-Main] 2025-03-24 17:56:59 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[28488 - Suricata-Main] 2025-03-24 17:56:59 Info: suricata: Setting engine mode to IDS mode by default
+[28488 - Suricata-Main] 2025-03-24 17:56:59 Info: exception-policy: master exception-policy set to: auto
+[24988 - Suricata-Main] 2025-03-24 19:24:16 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24988 - Suricata-Main] 2025-03-24 19:24:16 Info: cpu: CPUs/cores online: 8
+[24988 - Suricata-Main] 2025-03-24 19:24:16 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24988 - Suricata-Main] 2025-03-24 19:24:16 Info: suricata: Setting engine mode to IDS mode by default
+[24988 - Suricata-Main] 2025-03-24 19:24:16 Info: exception-policy: master exception-policy set to: auto
+[25164 - Suricata-Main] 2025-03-24 19:43:43 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25164 - Suricata-Main] 2025-03-24 19:43:43 Info: cpu: CPUs/cores online: 8
+[25164 - Suricata-Main] 2025-03-24 19:43:43 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25164 - Suricata-Main] 2025-03-24 19:43:43 Info: suricata: Setting engine mode to IDS mode by default
+[25164 - Suricata-Main] 2025-03-24 19:43:43 Info: exception-policy: master exception-policy set to: auto
+[7492 - Suricata-Main] 2025-03-24 19:48:14 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[7492 - Suricata-Main] 2025-03-24 19:48:14 Info: cpu: CPUs/cores online: 8
+[7492 - Suricata-Main] 2025-03-24 19:48:14 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[7492 - Suricata-Main] 2025-03-24 19:48:14 Info: suricata: Setting engine mode to IDS mode by default
+[7492 - Suricata-Main] 2025-03-24 19:48:14 Info: exception-policy: master exception-policy set to: auto
+[22052 - Suricata-Main] 2025-03-25 22:56:28 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22052 - Suricata-Main] 2025-03-25 22:56:28 Info: cpu: CPUs/cores online: 8
+[22052 - Suricata-Main] 2025-03-25 22:56:28 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22052 - Suricata-Main] 2025-03-25 22:56:28 Info: suricata: Setting engine mode to IDS mode by default
+[22052 - Suricata-Main] 2025-03-25 22:56:28 Info: exception-policy: master exception-policy set to: auto
+[23220 - Suricata-Main] 2025-03-25 22:58:19 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23220 - Suricata-Main] 2025-03-25 22:58:19 Info: cpu: CPUs/cores online: 8
+[23220 - Suricata-Main] 2025-03-25 22:58:19 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23220 - Suricata-Main] 2025-03-25 22:58:19 Info: suricata: Setting engine mode to IDS mode by default
+[23220 - Suricata-Main] 2025-03-25 22:58:19 Info: exception-policy: master exception-policy set to: auto
+[21436 - Suricata-Main] 2025-03-25 23:36:50 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21436 - Suricata-Main] 2025-03-25 23:36:50 Info: cpu: CPUs/cores online: 8
+[21436 - Suricata-Main] 2025-03-25 23:36:50 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21436 - Suricata-Main] 2025-03-25 23:36:50 Info: suricata: Setting engine mode to IDS mode by default
+[21436 - Suricata-Main] 2025-03-25 23:36:50 Info: exception-policy: master exception-policy set to: auto
+[27480 - Suricata-Main] 2025-03-25 23:38:28 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[27480 - Suricata-Main] 2025-03-25 23:38:28 Info: cpu: CPUs/cores online: 8
+[27480 - Suricata-Main] 2025-03-25 23:38:28 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[27480 - Suricata-Main] 2025-03-25 23:38:28 Info: suricata: Setting engine mode to IDS mode by default
+[27480 - Suricata-Main] 2025-03-25 23:38:28 Info: exception-policy: master exception-policy set to: auto
+[25160 - Suricata-Main] 2025-03-25 23:47:28 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25160 - Suricata-Main] 2025-03-25 23:47:28 Info: cpu: CPUs/cores online: 8
+[25160 - Suricata-Main] 2025-03-25 23:47:28 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25160 - Suricata-Main] 2025-03-25 23:47:28 Info: suricata: Setting engine mode to IDS mode by default
+[25160 - Suricata-Main] 2025-03-25 23:47:28 Info: exception-policy: master exception-policy set to: auto
+[22596 - Suricata-Main] 2025-03-26 00:23:23 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22596 - Suricata-Main] 2025-03-26 00:23:23 Info: cpu: CPUs/cores online: 8
+[22596 - Suricata-Main] 2025-03-26 00:23:23 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22596 - Suricata-Main] 2025-03-26 00:23:23 Info: suricata: Setting engine mode to IDS mode by default
+[22596 - Suricata-Main] 2025-03-26 00:23:23 Info: exception-policy: master exception-policy set to: auto
+[29588 - Suricata-Main] 2025-03-26 00:29:57 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[29588 - Suricata-Main] 2025-03-26 00:29:57 Info: cpu: CPUs/cores online: 8
+[29588 - Suricata-Main] 2025-03-26 00:29:57 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[29588 - Suricata-Main] 2025-03-26 00:29:57 Info: suricata: Setting engine mode to IDS mode by default
+[29588 - Suricata-Main] 2025-03-26 00:29:57 Info: exception-policy: master exception-policy set to: auto
+[22232 - Suricata-Main] 2025-03-26 00:37:54 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22232 - Suricata-Main] 2025-03-26 00:37:54 Info: cpu: CPUs/cores online: 8
+[22232 - Suricata-Main] 2025-03-26 00:37:54 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22232 - Suricata-Main] 2025-03-26 00:37:54 Info: suricata: Setting engine mode to IDS mode by default
+[22232 - Suricata-Main] 2025-03-26 00:37:54 Info: exception-policy: master exception-policy set to: auto
+[26600 - Suricata-Main] 2025-03-26 00:46:33 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[26600 - Suricata-Main] 2025-03-26 00:46:33 Info: cpu: CPUs/cores online: 8
+[26600 - Suricata-Main] 2025-03-26 00:46:33 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[26600 - Suricata-Main] 2025-03-26 00:46:33 Info: suricata: Setting engine mode to IDS mode by default
+[26600 - Suricata-Main] 2025-03-26 00:46:33 Info: exception-policy: master exception-policy set to: auto
+[25180 - Suricata-Main] 2025-03-26 00:48:04 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25180 - Suricata-Main] 2025-03-26 00:48:04 Info: cpu: CPUs/cores online: 8
+[25180 - Suricata-Main] 2025-03-26 00:48:04 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25180 - Suricata-Main] 2025-03-26 00:48:04 Info: suricata: Setting engine mode to IDS mode by default
+[25180 - Suricata-Main] 2025-03-26 00:48:04 Info: exception-policy: master exception-policy set to: auto
+[7680 - Suricata-Main] 2025-03-26 00:50:43 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[7680 - Suricata-Main] 2025-03-26 00:50:43 Info: cpu: CPUs/cores online: 8
+[7680 - Suricata-Main] 2025-03-26 00:50:43 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[7680 - Suricata-Main] 2025-03-26 00:50:43 Info: suricata: Setting engine mode to IDS mode by default
+[7680 - Suricata-Main] 2025-03-26 00:50:43 Info: exception-policy: master exception-policy set to: auto
+[28892 - Suricata-Main] 2025-03-26 00:54:13 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[28892 - Suricata-Main] 2025-03-26 00:54:13 Info: cpu: CPUs/cores online: 8
+[28892 - Suricata-Main] 2025-03-26 00:54:13 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[28892 - Suricata-Main] 2025-03-26 00:54:13 Info: suricata: Setting engine mode to IDS mode by default
+[28892 - Suricata-Main] 2025-03-26 00:54:13 Info: exception-policy: master exception-policy set to: auto
+[24604 - Suricata-Main] 2025-03-26 00:59:44 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24604 - Suricata-Main] 2025-03-26 00:59:44 Info: cpu: CPUs/cores online: 8
+[24604 - Suricata-Main] 2025-03-26 00:59:44 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24604 - Suricata-Main] 2025-03-26 00:59:44 Info: suricata: Setting engine mode to IDS mode by default
+[24604 - Suricata-Main] 2025-03-26 00:59:44 Info: exception-policy: master exception-policy set to: auto
+[18864 - Suricata-Main] 2025-03-26 01:10:42 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18864 - Suricata-Main] 2025-03-26 01:10:42 Info: cpu: CPUs/cores online: 8
+[18864 - Suricata-Main] 2025-03-26 01:10:42 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18864 - Suricata-Main] 2025-03-26 01:10:42 Info: suricata: Setting engine mode to IDS mode by default
+[18864 - Suricata-Main] 2025-03-26 01:10:42 Info: exception-policy: master exception-policy set to: auto
+[21284 - Suricata-Main] 2025-03-26 01:12:47 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21284 - Suricata-Main] 2025-03-26 01:12:47 Info: cpu: CPUs/cores online: 8
+[21284 - Suricata-Main] 2025-03-26 01:12:47 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21284 - Suricata-Main] 2025-03-26 01:12:47 Info: suricata: Setting engine mode to IDS mode by default
+[21284 - Suricata-Main] 2025-03-26 01:12:47 Info: exception-policy: master exception-policy set to: auto
+[22716 - Suricata-Main] 2025-03-26 14:50:56 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22716 - Suricata-Main] 2025-03-26 14:50:56 Info: cpu: CPUs/cores online: 8
+[22716 - Suricata-Main] 2025-03-26 14:50:56 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22716 - Suricata-Main] 2025-03-26 14:50:56 Info: suricata: Setting engine mode to IDS mode by default
+[22716 - Suricata-Main] 2025-03-26 14:50:56 Info: exception-policy: master exception-policy set to: auto
+[15724 - Suricata-Main] 2025-03-26 14:57:11 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[15724 - Suricata-Main] 2025-03-26 14:57:11 Info: cpu: CPUs/cores online: 8
+[15724 - Suricata-Main] 2025-03-26 14:57:11 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[15724 - Suricata-Main] 2025-03-26 14:57:11 Info: suricata: Setting engine mode to IDS mode by default
+[15724 - Suricata-Main] 2025-03-26 14:57:11 Info: exception-policy: master exception-policy set to: auto
+[6456 - Suricata-Main] 2025-03-26 15:02:50 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[6456 - Suricata-Main] 2025-03-26 15:02:50 Info: cpu: CPUs/cores online: 8
+[6456 - Suricata-Main] 2025-03-26 15:02:50 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[6456 - Suricata-Main] 2025-03-26 15:02:50 Info: suricata: Setting engine mode to IDS mode by default
+[6456 - Suricata-Main] 2025-03-26 15:02:50 Info: exception-policy: master exception-policy set to: auto
+[22316 - Suricata-Main] 2025-03-26 15:26:43 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22316 - Suricata-Main] 2025-03-26 15:26:43 Info: cpu: CPUs/cores online: 8
+[22316 - Suricata-Main] 2025-03-26 15:26:43 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22316 - Suricata-Main] 2025-03-26 15:26:43 Info: suricata: Setting engine mode to IDS mode by default
+[22316 - Suricata-Main] 2025-03-26 15:26:43 Info: exception-policy: master exception-policy set to: auto
+[3596 - Suricata-Main] 2025-03-26 15:39:50 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[3596 - Suricata-Main] 2025-03-26 15:39:50 Info: cpu: CPUs/cores online: 8
+[3596 - Suricata-Main] 2025-03-26 15:39:50 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[3596 - Suricata-Main] 2025-03-26 15:39:50 Info: suricata: Setting engine mode to IDS mode by default
+[3596 - Suricata-Main] 2025-03-26 15:39:50 Info: exception-policy: master exception-policy set to: auto
+[21868 - Suricata-Main] 2025-03-26 16:28:11 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21868 - Suricata-Main] 2025-03-26 16:28:11 Info: cpu: CPUs/cores online: 8
+[21868 - Suricata-Main] 2025-03-26 16:28:11 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21868 - Suricata-Main] 2025-03-26 16:28:11 Info: suricata: Setting engine mode to IDS mode by default
+[21868 - Suricata-Main] 2025-03-26 16:28:11 Info: exception-policy: master exception-policy set to: auto
+[6460 - Suricata-Main] 2025-03-26 16:34:09 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[6460 - Suricata-Main] 2025-03-26 16:34:09 Info: cpu: CPUs/cores online: 8
+[6460 - Suricata-Main] 2025-03-26 16:34:09 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[6460 - Suricata-Main] 2025-03-26 16:34:09 Info: suricata: Setting engine mode to IDS mode by default
+[6460 - Suricata-Main] 2025-03-26 16:34:09 Info: exception-policy: master exception-policy set to: auto
+[20752 - Suricata-Main] 2025-03-26 16:47:20 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20752 - Suricata-Main] 2025-03-26 16:47:20 Info: cpu: CPUs/cores online: 8
+[20752 - Suricata-Main] 2025-03-26 16:47:20 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20752 - Suricata-Main] 2025-03-26 16:47:20 Info: suricata: Setting engine mode to IDS mode by default
+[20752 - Suricata-Main] 2025-03-26 16:47:20 Info: exception-policy: master exception-policy set to: auto
+[21824 - Suricata-Main] 2025-03-26 17:24:21 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21824 - Suricata-Main] 2025-03-26 17:24:21 Info: cpu: CPUs/cores online: 8
+[21824 - Suricata-Main] 2025-03-26 17:24:21 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21824 - Suricata-Main] 2025-03-26 17:24:21 Info: suricata: Setting engine mode to IDS mode by default
+[21824 - Suricata-Main] 2025-03-26 17:24:21 Info: exception-policy: master exception-policy set to: auto
+[19884 - Suricata-Main] 2025-03-26 17:26:55 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19884 - Suricata-Main] 2025-03-26 17:26:55 Info: cpu: CPUs/cores online: 8
+[19884 - Suricata-Main] 2025-03-26 17:26:55 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19884 - Suricata-Main] 2025-03-26 17:26:55 Info: suricata: Setting engine mode to IDS mode by default
+[19884 - Suricata-Main] 2025-03-26 17:26:55 Info: exception-policy: master exception-policy set to: auto
+[23468 - Suricata-Main] 2025-03-26 17:33:33 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23468 - Suricata-Main] 2025-03-26 17:33:33 Info: cpu: CPUs/cores online: 8
+[23468 - Suricata-Main] 2025-03-26 17:33:33 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23468 - Suricata-Main] 2025-03-26 17:33:33 Info: suricata: Setting engine mode to IDS mode by default
+[23468 - Suricata-Main] 2025-03-26 17:33:33 Info: exception-policy: master exception-policy set to: auto
+[22896 - Suricata-Main] 2025-03-26 17:34:11 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22896 - Suricata-Main] 2025-03-26 17:34:11 Info: cpu: CPUs/cores online: 8
+[22896 - Suricata-Main] 2025-03-26 17:34:11 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22896 - Suricata-Main] 2025-03-26 17:34:11 Info: suricata: Setting engine mode to IDS mode by default
+[22896 - Suricata-Main] 2025-03-26 17:34:11 Info: exception-policy: master exception-policy set to: auto
+[184 - Suricata-Main] 2025-03-26 17:42:36 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[184 - Suricata-Main] 2025-03-26 17:42:36 Info: cpu: CPUs/cores online: 8
+[184 - Suricata-Main] 2025-03-26 17:42:36 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[184 - Suricata-Main] 2025-03-26 17:42:36 Info: suricata: Setting engine mode to IDS mode by default
+[184 - Suricata-Main] 2025-03-26 17:42:36 Info: exception-policy: master exception-policy set to: auto
+[22368 - Suricata-Main] 2025-03-26 17:55:50 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22368 - Suricata-Main] 2025-03-26 17:55:50 Info: cpu: CPUs/cores online: 8
+[22368 - Suricata-Main] 2025-03-26 17:55:50 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22368 - Suricata-Main] 2025-03-26 17:55:50 Info: suricata: Setting engine mode to IDS mode by default
+[22368 - Suricata-Main] 2025-03-26 17:55:50 Info: exception-policy: master exception-policy set to: auto
+[20908 - Suricata-Main] 2025-03-26 17:57:35 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20908 - Suricata-Main] 2025-03-26 17:57:35 Info: cpu: CPUs/cores online: 8
+[20908 - Suricata-Main] 2025-03-26 17:57:35 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20908 - Suricata-Main] 2025-03-26 17:57:35 Info: suricata: Setting engine mode to IDS mode by default
+[20908 - Suricata-Main] 2025-03-26 17:57:35 Info: exception-policy: master exception-policy set to: auto
+[22680 - Suricata-Main] 2025-03-26 18:59:56 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22680 - Suricata-Main] 2025-03-26 18:59:56 Info: cpu: CPUs/cores online: 8
+[22680 - Suricata-Main] 2025-03-26 18:59:56 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22680 - Suricata-Main] 2025-03-26 18:59:56 Info: suricata: Setting engine mode to IDS mode by default
+[22680 - Suricata-Main] 2025-03-26 18:59:56 Info: exception-policy: master exception-policy set to: auto
+[21164 - Suricata-Main] 2025-03-26 19:23:53 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21164 - Suricata-Main] 2025-03-26 19:23:53 Info: cpu: CPUs/cores online: 8
+[21164 - Suricata-Main] 2025-03-26 19:23:53 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21164 - Suricata-Main] 2025-03-26 19:23:53 Info: suricata: Setting engine mode to IDS mode by default
+[21164 - Suricata-Main] 2025-03-26 19:23:53 Info: exception-policy: master exception-policy set to: auto
+[19300 - Suricata-Main] 2025-03-26 19:42:46 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19300 - Suricata-Main] 2025-03-26 19:42:46 Info: cpu: CPUs/cores online: 8
+[19300 - Suricata-Main] 2025-03-26 19:42:46 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19300 - Suricata-Main] 2025-03-26 19:42:46 Info: suricata: Setting engine mode to IDS mode by default
+[19300 - Suricata-Main] 2025-03-26 19:42:46 Info: exception-policy: master exception-policy set to: auto
+[6404 - Suricata-Main] 2025-03-26 19:49:33 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[6404 - Suricata-Main] 2025-03-26 19:49:33 Info: cpu: CPUs/cores online: 8
+[6404 - Suricata-Main] 2025-03-26 19:49:33 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[6404 - Suricata-Main] 2025-03-26 19:49:33 Info: suricata: Setting engine mode to IDS mode by default
+[6404 - Suricata-Main] 2025-03-26 19:49:33 Info: exception-policy: master exception-policy set to: auto
+[22764 - Suricata-Main] 2025-03-26 19:57:47 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22764 - Suricata-Main] 2025-03-26 19:57:47 Info: cpu: CPUs/cores online: 8
+[22764 - Suricata-Main] 2025-03-26 19:57:47 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22764 - Suricata-Main] 2025-03-26 19:57:47 Info: suricata: Setting engine mode to IDS mode by default
+[22764 - Suricata-Main] 2025-03-26 19:57:47 Info: exception-policy: master exception-policy set to: auto
+[21528 - Suricata-Main] 2025-03-26 20:01:18 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21528 - Suricata-Main] 2025-03-26 20:01:18 Info: cpu: CPUs/cores online: 8
+[21528 - Suricata-Main] 2025-03-26 20:01:18 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21528 - Suricata-Main] 2025-03-26 20:01:18 Info: suricata: Setting engine mode to IDS mode by default
+[21528 - Suricata-Main] 2025-03-26 20:01:18 Info: exception-policy: master exception-policy set to: auto
+[924 - Suricata-Main] 2025-03-27 13:13:21 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[924 - Suricata-Main] 2025-03-27 13:13:21 Info: cpu: CPUs/cores online: 8
+[924 - Suricata-Main] 2025-03-27 13:13:21 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[924 - Suricata-Main] 2025-03-27 13:13:21 Info: suricata: Setting engine mode to IDS mode by default
+[924 - Suricata-Main] 2025-03-27 13:13:21 Info: exception-policy: master exception-policy set to: auto
+[9600 - Suricata-Main] 2025-03-27 13:41:27 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[9600 - Suricata-Main] 2025-03-27 13:41:27 Info: cpu: CPUs/cores online: 8
+[9600 - Suricata-Main] 2025-03-27 13:41:27 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[9600 - Suricata-Main] 2025-03-27 13:41:27 Info: suricata: Setting engine mode to IDS mode by default
+[9600 - Suricata-Main] 2025-03-27 13:41:27 Info: exception-policy: master exception-policy set to: auto
+[18460 - Suricata-Main] 2025-03-27 15:36:33 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18460 - Suricata-Main] 2025-03-27 15:36:33 Info: cpu: CPUs/cores online: 8
+[18460 - Suricata-Main] 2025-03-27 15:36:33 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18460 - Suricata-Main] 2025-03-27 15:36:33 Info: suricata: Setting engine mode to IDS mode by default
+[18460 - Suricata-Main] 2025-03-27 15:36:33 Info: exception-policy: master exception-policy set to: auto
+[23912 - Suricata-Main] 2025-03-27 16:18:37 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23912 - Suricata-Main] 2025-03-27 16:18:37 Info: cpu: CPUs/cores online: 8
+[23912 - Suricata-Main] 2025-03-27 16:18:37 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23912 - Suricata-Main] 2025-03-27 16:18:37 Info: suricata: Setting engine mode to IDS mode by default
+[23912 - Suricata-Main] 2025-03-27 16:18:37 Info: exception-policy: master exception-policy set to: auto
+[25300 - Suricata-Main] 2025-03-27 16:28:37 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25300 - Suricata-Main] 2025-03-27 16:28:37 Info: cpu: CPUs/cores online: 8
+[25300 - Suricata-Main] 2025-03-27 16:28:37 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25300 - Suricata-Main] 2025-03-27 16:28:37 Info: suricata: Setting engine mode to IDS mode by default
+[25300 - Suricata-Main] 2025-03-27 16:28:37 Info: exception-policy: master exception-policy set to: auto
+[26900 - Suricata-Main] 2025-03-27 16:48:37 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[26900 - Suricata-Main] 2025-03-27 16:48:37 Info: cpu: CPUs/cores online: 8
+[26900 - Suricata-Main] 2025-03-27 16:48:37 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[26900 - Suricata-Main] 2025-03-27 16:48:37 Info: suricata: Setting engine mode to IDS mode by default
+[26900 - Suricata-Main] 2025-03-27 16:48:37 Info: exception-policy: master exception-policy set to: auto
+[17428 - Suricata-Main] 2025-03-27 17:50:53 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17428 - Suricata-Main] 2025-03-27 17:50:53 Info: cpu: CPUs/cores online: 8
+[17428 - Suricata-Main] 2025-03-27 17:50:53 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17428 - Suricata-Main] 2025-03-27 17:50:53 Info: suricata: Setting engine mode to IDS mode by default
+[17428 - Suricata-Main] 2025-03-27 17:50:53 Info: exception-policy: master exception-policy set to: auto
+[26828 - Suricata-Main] 2025-03-27 17:56:43 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[26828 - Suricata-Main] 2025-03-27 17:56:43 Info: cpu: CPUs/cores online: 8
+[26828 - Suricata-Main] 2025-03-27 17:56:43 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[26828 - Suricata-Main] 2025-03-27 17:56:43 Info: suricata: Setting engine mode to IDS mode by default
+[26828 - Suricata-Main] 2025-03-27 17:56:43 Info: exception-policy: master exception-policy set to: auto
+[3572 - Suricata-Main] 2025-03-27 18:20:45 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[3572 - Suricata-Main] 2025-03-27 18:20:45 Info: cpu: CPUs/cores online: 8
+[3572 - Suricata-Main] 2025-03-27 18:20:45 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[3572 - Suricata-Main] 2025-03-27 18:20:45 Info: suricata: Setting engine mode to IDS mode by default
+[3572 - Suricata-Main] 2025-03-27 18:20:45 Info: exception-policy: master exception-policy set to: auto
+[22568 - Suricata-Main] 2025-03-27 18:24:51 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22568 - Suricata-Main] 2025-03-27 18:24:51 Info: cpu: CPUs/cores online: 8
+[22568 - Suricata-Main] 2025-03-27 18:24:51 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22568 - Suricata-Main] 2025-03-27 18:24:51 Info: suricata: Setting engine mode to IDS mode by default
+[22568 - Suricata-Main] 2025-03-27 18:24:51 Info: exception-policy: master exception-policy set to: auto
+[25476 - Suricata-Main] 2025-03-27 18:56:34 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25476 - Suricata-Main] 2025-03-27 18:56:34 Info: cpu: CPUs/cores online: 8
+[25476 - Suricata-Main] 2025-03-27 18:56:34 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25476 - Suricata-Main] 2025-03-27 18:56:34 Info: suricata: Setting engine mode to IDS mode by default
+[25476 - Suricata-Main] 2025-03-27 18:56:34 Info: exception-policy: master exception-policy set to: auto
+[13680 - Suricata-Main] 2025-03-27 19:38:06 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[13680 - Suricata-Main] 2025-03-27 19:38:06 Info: cpu: CPUs/cores online: 8
+[13680 - Suricata-Main] 2025-03-27 19:38:06 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[13680 - Suricata-Main] 2025-03-27 19:38:06 Info: suricata: Setting engine mode to IDS mode by default
+[13680 - Suricata-Main] 2025-03-27 19:38:06 Info: exception-policy: master exception-policy set to: auto
+[24912 - Suricata-Main] 2025-03-27 19:51:56 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24912 - Suricata-Main] 2025-03-27 19:51:56 Info: cpu: CPUs/cores online: 8
+[24912 - Suricata-Main] 2025-03-27 19:51:56 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24912 - Suricata-Main] 2025-03-27 19:51:56 Info: suricata: Setting engine mode to IDS mode by default
+[24912 - Suricata-Main] 2025-03-27 19:51:56 Info: exception-policy: master exception-policy set to: auto
+[24616 - Suricata-Main] 2025-03-27 19:53:09 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24616 - Suricata-Main] 2025-03-27 19:53:09 Info: cpu: CPUs/cores online: 8
+[24616 - Suricata-Main] 2025-03-27 19:53:09 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24616 - Suricata-Main] 2025-03-27 19:53:09 Info: suricata: Setting engine mode to IDS mode by default
+[24616 - Suricata-Main] 2025-03-27 19:53:09 Info: exception-policy: master exception-policy set to: auto
+[27644 - Suricata-Main] 2025-03-27 19:56:32 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[27644 - Suricata-Main] 2025-03-27 19:56:32 Info: cpu: CPUs/cores online: 8
+[27644 - Suricata-Main] 2025-03-27 19:56:32 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[27644 - Suricata-Main] 2025-03-27 19:56:32 Info: suricata: Setting engine mode to IDS mode by default
+[27644 - Suricata-Main] 2025-03-27 19:56:32 Info: exception-policy: master exception-policy set to: auto
+[25936 - Suricata-Main] 2025-03-27 20:22:21 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25936 - Suricata-Main] 2025-03-27 20:22:21 Info: cpu: CPUs/cores online: 8
+[25936 - Suricata-Main] 2025-03-27 20:22:21 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25936 - Suricata-Main] 2025-03-27 20:22:21 Info: suricata: Setting engine mode to IDS mode by default
+[25936 - Suricata-Main] 2025-03-27 20:22:21 Info: exception-policy: master exception-policy set to: auto
+[4672 - Suricata-Main] 2025-03-27 20:36:48 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[4672 - Suricata-Main] 2025-03-27 20:36:48 Info: cpu: CPUs/cores online: 8
+[4672 - Suricata-Main] 2025-03-27 20:36:48 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[4672 - Suricata-Main] 2025-03-27 20:36:48 Info: suricata: Setting engine mode to IDS mode by default
+[4672 - Suricata-Main] 2025-03-27 20:36:48 Info: exception-policy: master exception-policy set to: auto
+[6088 - Suricata-Main] 2025-03-27 20:48:37 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[6088 - Suricata-Main] 2025-03-27 20:48:37 Info: cpu: CPUs/cores online: 8
+[6088 - Suricata-Main] 2025-03-27 20:48:37 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[6088 - Suricata-Main] 2025-03-27 20:48:37 Info: suricata: Setting engine mode to IDS mode by default
+[6088 - Suricata-Main] 2025-03-27 20:48:37 Info: exception-policy: master exception-policy set to: auto
+[26120 - Suricata-Main] 2025-03-27 21:21:29 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[26120 - Suricata-Main] 2025-03-27 21:21:29 Info: cpu: CPUs/cores online: 8
+[26120 - Suricata-Main] 2025-03-27 21:21:29 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[26120 - Suricata-Main] 2025-03-27 21:21:29 Info: suricata: Setting engine mode to IDS mode by default
+[26120 - Suricata-Main] 2025-03-27 21:21:29 Info: exception-policy: master exception-policy set to: auto
+[18860 - Suricata-Main] 2025-03-27 21:26:02 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18860 - Suricata-Main] 2025-03-27 21:26:02 Info: cpu: CPUs/cores online: 8
+[18860 - Suricata-Main] 2025-03-27 21:26:02 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18860 - Suricata-Main] 2025-03-27 21:26:02 Info: suricata: Setting engine mode to IDS mode by default
+[18860 - Suricata-Main] 2025-03-27 21:26:02 Info: exception-policy: master exception-policy set to: auto
+[22152 - Suricata-Main] 2025-03-27 21:44:06 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22152 - Suricata-Main] 2025-03-27 21:44:06 Info: cpu: CPUs/cores online: 8
+[22152 - Suricata-Main] 2025-03-27 21:44:06 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22152 - Suricata-Main] 2025-03-27 21:44:06 Info: suricata: Setting engine mode to IDS mode by default
+[22152 - Suricata-Main] 2025-03-27 21:44:06 Info: exception-policy: master exception-policy set to: auto
+[19640 - Suricata-Main] 2025-03-27 22:01:30 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19640 - Suricata-Main] 2025-03-27 22:01:30 Info: cpu: CPUs/cores online: 8
+[19640 - Suricata-Main] 2025-03-27 22:01:30 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19640 - Suricata-Main] 2025-03-27 22:01:30 Info: suricata: Setting engine mode to IDS mode by default
+[19640 - Suricata-Main] 2025-03-27 22:01:30 Info: exception-policy: master exception-policy set to: auto
+[2800 - Suricata-Main] 2025-03-27 22:11:06 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[2800 - Suricata-Main] 2025-03-27 22:11:06 Info: cpu: CPUs/cores online: 8
+[2800 - Suricata-Main] 2025-03-27 22:11:06 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[2800 - Suricata-Main] 2025-03-27 22:11:06 Info: suricata: Setting engine mode to IDS mode by default
+[2800 - Suricata-Main] 2025-03-27 22:11:06 Info: exception-policy: master exception-policy set to: auto
+[924 - Suricata-Main] 2025-03-27 23:04:11 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[924 - Suricata-Main] 2025-03-27 23:04:11 Info: cpu: CPUs/cores online: 8
+[924 - Suricata-Main] 2025-03-27 23:04:11 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[924 - Suricata-Main] 2025-03-27 23:04:11 Info: suricata: Setting engine mode to IDS mode by default
+[924 - Suricata-Main] 2025-03-27 23:04:11 Info: exception-policy: master exception-policy set to: auto
+[23308 - Suricata-Main] 2025-03-28 19:47:03 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23308 - Suricata-Main] 2025-03-28 19:47:03 Info: cpu: CPUs/cores online: 8
+[23308 - Suricata-Main] 2025-03-28 19:47:03 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23308 - Suricata-Main] 2025-03-28 19:47:03 Info: suricata: Setting engine mode to IDS mode by default
+[23308 - Suricata-Main] 2025-03-28 19:47:03 Info: exception-policy: master exception-policy set to: auto
+[20820 - Suricata-Main] 2025-04-08 15:29:24 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20820 - Suricata-Main] 2025-04-08 15:29:24 Info: cpu: CPUs/cores online: 8
+[20820 - Suricata-Main] 2025-04-08 15:29:24 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20820 - Suricata-Main] 2025-04-08 15:29:24 Info: suricata: Setting engine mode to IDS mode by default
+[20820 - Suricata-Main] 2025-04-08 15:29:24 Info: exception-policy: master exception-policy set to: auto
+[12784 - Suricata-Main] 2025-04-08 15:30:38 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[12784 - Suricata-Main] 2025-04-08 15:30:38 Info: cpu: CPUs/cores online: 8
+[12784 - Suricata-Main] 2025-04-08 15:30:38 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[12784 - Suricata-Main] 2025-04-08 15:30:38 Info: suricata: Setting engine mode to IDS mode by default
+[12784 - Suricata-Main] 2025-04-08 15:30:38 Info: exception-policy: master exception-policy set to: auto
+[24460 - Suricata-Main] 2025-04-08 15:41:54 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24460 - Suricata-Main] 2025-04-08 15:41:54 Info: cpu: CPUs/cores online: 8
+[24460 - Suricata-Main] 2025-04-08 15:41:54 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24460 - Suricata-Main] 2025-04-08 15:41:54 Info: suricata: Setting engine mode to IDS mode by default
+[24460 - Suricata-Main] 2025-04-08 15:41:54 Info: exception-policy: master exception-policy set to: auto
+[8804 - Suricata-Main] 2025-04-08 18:33:40 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[8804 - Suricata-Main] 2025-04-08 18:33:40 Info: cpu: CPUs/cores online: 8
+[8804 - Suricata-Main] 2025-04-08 18:33:40 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[8804 - Suricata-Main] 2025-04-08 18:33:40 Info: suricata: Setting engine mode to IDS mode by default
+[8804 - Suricata-Main] 2025-04-08 18:33:40 Info: exception-policy: master exception-policy set to: auto
+[17028 - Suricata-Main] 2025-06-25 17:20:53 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17028 - Suricata-Main] 2025-06-25 17:20:53 Info: cpu: CPUs/cores online: 8
+[17028 - Suricata-Main] 2025-06-25 17:20:53 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17028 - Suricata-Main] 2025-06-25 17:20:53 Info: suricata: Setting engine mode to IDS mode by default
+[17028 - Suricata-Main] 2025-06-25 17:20:53 Info: exception-policy: master exception-policy set to: auto
+[12028 - Suricata-Main] 2025-06-25 17:46:12 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[12028 - Suricata-Main] 2025-06-25 17:46:12 Info: cpu: CPUs/cores online: 8
+[12028 - Suricata-Main] 2025-06-25 17:46:12 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[12028 - Suricata-Main] 2025-06-25 17:46:12 Info: suricata: Setting engine mode to IDS mode by default
+[12028 - Suricata-Main] 2025-06-25 17:46:12 Info: exception-policy: master exception-policy set to: auto
+[23044 - Suricata-Main] 2025-06-25 18:51:30 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23044 - Suricata-Main] 2025-06-25 18:51:30 Info: cpu: CPUs/cores online: 8
+[23044 - Suricata-Main] 2025-06-25 18:51:30 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23044 - Suricata-Main] 2025-06-25 18:51:30 Info: suricata: Setting engine mode to IDS mode by default
+[23044 - Suricata-Main] 2025-06-25 18:51:30 Info: exception-policy: master exception-policy set to: auto
+[20692 - Suricata-Main] 2025-06-25 18:58:11 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20692 - Suricata-Main] 2025-06-25 18:58:11 Info: cpu: CPUs/cores online: 8
+[20692 - Suricata-Main] 2025-06-25 18:58:11 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20692 - Suricata-Main] 2025-06-25 18:58:11 Info: suricata: Setting engine mode to IDS mode by default
+[20692 - Suricata-Main] 2025-06-25 18:58:11 Info: exception-policy: master exception-policy set to: auto
+[6440 - Suricata-Main] 2025-06-25 19:14:50 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[6440 - Suricata-Main] 2025-06-25 19:14:50 Info: cpu: CPUs/cores online: 8
+[6440 - Suricata-Main] 2025-06-25 19:14:50 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[6440 - Suricata-Main] 2025-06-25 19:14:50 Info: suricata: Setting engine mode to IDS mode by default
+[6440 - Suricata-Main] 2025-06-25 19:14:50 Info: exception-policy: master exception-policy set to: auto
+[25252 - Suricata-Main] 2025-07-01 15:51:23 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25252 - Suricata-Main] 2025-07-01 15:51:23 Info: cpu: CPUs/cores online: 8
+[25252 - Suricata-Main] 2025-07-01 15:51:23 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25252 - Suricata-Main] 2025-07-01 15:51:23 Info: suricata: Setting engine mode to IDS mode by default
+[25252 - Suricata-Main] 2025-07-01 15:51:23 Info: exception-policy: master exception-policy set to: auto
+[23596 - Suricata-Main] 2025-07-07 14:50:17 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23596 - Suricata-Main] 2025-07-07 14:50:17 Info: cpu: CPUs/cores online: 8
+[23596 - Suricata-Main] 2025-07-07 14:50:17 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23596 - Suricata-Main] 2025-07-07 14:50:17 Info: suricata: Setting engine mode to IDS mode by default
+[23596 - Suricata-Main] 2025-07-07 14:50:17 Info: exception-policy: master exception-policy set to: auto
+[21120 - Suricata-Main] 2025-07-07 18:28:25 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21120 - Suricata-Main] 2025-07-07 18:28:25 Info: cpu: CPUs/cores online: 8
+[21120 - Suricata-Main] 2025-07-07 18:28:25 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21120 - Suricata-Main] 2025-07-07 18:28:25 Info: suricata: Setting engine mode to IDS mode by default
+[21120 - Suricata-Main] 2025-07-07 18:28:25 Info: exception-policy: master exception-policy set to: auto
+[21628 - Suricata-Main] 2025-07-07 18:52:09 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21628 - Suricata-Main] 2025-07-07 18:52:09 Info: cpu: CPUs/cores online: 8
+[21628 - Suricata-Main] 2025-07-07 18:52:09 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21628 - Suricata-Main] 2025-07-07 18:52:09 Info: suricata: Setting engine mode to IDS mode by default
+[21628 - Suricata-Main] 2025-07-07 18:52:09 Info: exception-policy: master exception-policy set to: auto
+[8420 - Suricata-Main] 2025-07-07 19:09:00 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[8420 - Suricata-Main] 2025-07-07 19:09:00 Info: cpu: CPUs/cores online: 8
+[8420 - Suricata-Main] 2025-07-07 19:09:00 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[8420 - Suricata-Main] 2025-07-07 19:09:00 Info: suricata: Setting engine mode to IDS mode by default
+[8420 - Suricata-Main] 2025-07-07 19:09:00 Info: exception-policy: master exception-policy set to: auto
+[24480 - Suricata-Main] 2025-07-07 19:30:23 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24480 - Suricata-Main] 2025-07-07 19:30:23 Info: cpu: CPUs/cores online: 8
+[24480 - Suricata-Main] 2025-07-07 19:30:23 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24480 - Suricata-Main] 2025-07-07 19:30:23 Info: suricata: Setting engine mode to IDS mode by default
+[24480 - Suricata-Main] 2025-07-07 19:30:23 Info: exception-policy: master exception-policy set to: auto
+[23884 - Suricata-Main] 2025-07-07 19:35:03 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23884 - Suricata-Main] 2025-07-07 19:35:03 Info: cpu: CPUs/cores online: 8
+[23884 - Suricata-Main] 2025-07-07 19:35:03 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23884 - Suricata-Main] 2025-07-07 19:35:03 Info: suricata: Setting engine mode to IDS mode by default
+[23884 - Suricata-Main] 2025-07-07 19:35:03 Info: exception-policy: master exception-policy set to: auto
+[22380 - Suricata-Main] 2025-07-07 19:48:06 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22380 - Suricata-Main] 2025-07-07 19:48:06 Info: cpu: CPUs/cores online: 8
+[22380 - Suricata-Main] 2025-07-07 19:48:06 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22380 - Suricata-Main] 2025-07-07 19:48:06 Info: suricata: Setting engine mode to IDS mode by default
+[22380 - Suricata-Main] 2025-07-07 19:48:06 Info: exception-policy: master exception-policy set to: auto
+[23800 - Suricata-Main] 2025-07-07 20:12:07 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23800 - Suricata-Main] 2025-07-07 20:12:07 Info: cpu: CPUs/cores online: 8
+[23800 - Suricata-Main] 2025-07-07 20:12:07 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23800 - Suricata-Main] 2025-07-07 20:12:07 Info: suricata: Setting engine mode to IDS mode by default
+[23800 - Suricata-Main] 2025-07-07 20:12:07 Info: exception-policy: master exception-policy set to: auto
+[920 - Suricata-Main] 2025-07-07 21:26:32 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[920 - Suricata-Main] 2025-07-07 21:26:32 Info: cpu: CPUs/cores online: 8
+[920 - Suricata-Main] 2025-07-07 21:26:32 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[920 - Suricata-Main] 2025-07-07 21:26:32 Info: suricata: Setting engine mode to IDS mode by default
+[920 - Suricata-Main] 2025-07-07 21:26:32 Info: exception-policy: master exception-policy set to: auto
+[23224 - Suricata-Main] 2025-07-07 22:30:10 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23224 - Suricata-Main] 2025-07-07 22:30:10 Info: cpu: CPUs/cores online: 8
+[23224 - Suricata-Main] 2025-07-07 22:30:10 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23224 - Suricata-Main] 2025-07-07 22:30:10 Info: suricata: Setting engine mode to IDS mode by default
+[23224 - Suricata-Main] 2025-07-07 22:30:10 Info: exception-policy: master exception-policy set to: auto
+[18728 - Suricata-Main] 2025-07-08 12:59:28 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18728 - Suricata-Main] 2025-07-08 12:59:28 Info: cpu: CPUs/cores online: 8
+[18728 - Suricata-Main] 2025-07-08 12:59:28 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18728 - Suricata-Main] 2025-07-08 12:59:28 Info: suricata: Setting engine mode to IDS mode by default
+[18728 - Suricata-Main] 2025-07-08 12:59:28 Info: exception-policy: master exception-policy set to: auto
+[5376 - Suricata-Main] 2025-07-08 13:06:24 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[5376 - Suricata-Main] 2025-07-08 13:06:24 Info: cpu: CPUs/cores online: 8
+[5376 - Suricata-Main] 2025-07-08 13:06:24 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[5376 - Suricata-Main] 2025-07-08 13:06:24 Info: suricata: Setting engine mode to IDS mode by default
+[5376 - Suricata-Main] 2025-07-08 13:06:24 Info: exception-policy: master exception-policy set to: auto
+[21852 - Suricata-Main] 2025-07-08 17:19:08 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21852 - Suricata-Main] 2025-07-08 17:19:08 Info: cpu: CPUs/cores online: 8
+[21852 - Suricata-Main] 2025-07-08 17:19:08 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21852 - Suricata-Main] 2025-07-08 17:19:08 Info: suricata: Setting engine mode to IDS mode by default
+[21852 - Suricata-Main] 2025-07-08 17:19:08 Info: exception-policy: master exception-policy set to: auto
+[12620 - Suricata-Main] 2025-07-08 17:57:45 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[12620 - Suricata-Main] 2025-07-08 17:57:45 Info: cpu: CPUs/cores online: 8
+[12620 - Suricata-Main] 2025-07-08 17:57:45 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[12620 - Suricata-Main] 2025-07-08 17:57:45 Info: suricata: Setting engine mode to IDS mode by default
+[12620 - Suricata-Main] 2025-07-08 17:57:45 Info: exception-policy: master exception-policy set to: auto
+[13588 - Suricata-Main] 2025-07-08 18:40:35 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[13588 - Suricata-Main] 2025-07-08 18:40:35 Info: cpu: CPUs/cores online: 8
+[13588 - Suricata-Main] 2025-07-08 18:40:35 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[13588 - Suricata-Main] 2025-07-08 18:40:35 Info: suricata: Setting engine mode to IDS mode by default
+[13588 - Suricata-Main] 2025-07-08 18:40:35 Info: exception-policy: master exception-policy set to: auto
+[21484 - Suricata-Main] 2025-07-08 18:45:48 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21484 - Suricata-Main] 2025-07-08 18:45:48 Info: cpu: CPUs/cores online: 8
+[21484 - Suricata-Main] 2025-07-08 18:45:48 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21484 - Suricata-Main] 2025-07-08 18:45:48 Info: suricata: Setting engine mode to IDS mode by default
+[21484 - Suricata-Main] 2025-07-08 18:45:48 Info: exception-policy: master exception-policy set to: auto
+[9076 - Suricata-Main] 2025-07-10 15:35:41 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[9076 - Suricata-Main] 2025-07-10 15:35:41 Info: cpu: CPUs/cores online: 8
+[9076 - Suricata-Main] 2025-07-10 15:35:41 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[9076 - Suricata-Main] 2025-07-10 15:35:41 Info: suricata: Setting engine mode to IDS mode by default
+[9076 - Suricata-Main] 2025-07-10 15:35:41 Info: exception-policy: master exception-policy set to: auto
+[7240 - Suricata-Main] 2025-07-10 15:46:20 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[7240 - Suricata-Main] 2025-07-10 15:46:20 Info: cpu: CPUs/cores online: 8
+[7240 - Suricata-Main] 2025-07-10 15:46:20 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[7240 - Suricata-Main] 2025-07-10 15:46:20 Info: suricata: Setting engine mode to IDS mode by default
+[7240 - Suricata-Main] 2025-07-10 15:46:20 Info: exception-policy: master exception-policy set to: auto
+[5848 - Suricata-Main] 2025-07-10 15:51:17 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[5848 - Suricata-Main] 2025-07-10 15:51:17 Info: cpu: CPUs/cores online: 8
+[5848 - Suricata-Main] 2025-07-10 15:51:17 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[5848 - Suricata-Main] 2025-07-10 15:51:17 Info: suricata: Setting engine mode to IDS mode by default
+[5848 - Suricata-Main] 2025-07-10 15:51:17 Info: exception-policy: master exception-policy set to: auto
+[18092 - Suricata-Main] 2025-07-10 16:15:59 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18092 - Suricata-Main] 2025-07-10 16:15:59 Info: cpu: CPUs/cores online: 8
+[18092 - Suricata-Main] 2025-07-10 16:15:59 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18092 - Suricata-Main] 2025-07-10 16:15:59 Info: suricata: Setting engine mode to IDS mode by default
+[18092 - Suricata-Main] 2025-07-10 16:15:59 Info: exception-policy: master exception-policy set to: auto
+[23892 - Suricata-Main] 2025-07-10 16:44:43 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23892 - Suricata-Main] 2025-07-10 16:44:43 Info: cpu: CPUs/cores online: 8
+[23892 - Suricata-Main] 2025-07-10 16:44:43 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23892 - Suricata-Main] 2025-07-10 16:44:43 Info: suricata: Setting engine mode to IDS mode by default
+[23892 - Suricata-Main] 2025-07-10 16:44:43 Info: exception-policy: master exception-policy set to: auto
+[16292 - Suricata-Main] 2025-07-10 17:30:52 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[16292 - Suricata-Main] 2025-07-10 17:30:52 Info: cpu: CPUs/cores online: 8
+[16292 - Suricata-Main] 2025-07-10 17:30:52 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[16292 - Suricata-Main] 2025-07-10 17:30:52 Info: suricata: Setting engine mode to IDS mode by default
+[16292 - Suricata-Main] 2025-07-10 17:30:52 Info: exception-policy: master exception-policy set to: auto
+[14288 - Suricata-Main] 2025-07-10 17:33:53 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[14288 - Suricata-Main] 2025-07-10 17:33:53 Info: cpu: CPUs/cores online: 8
+[14288 - Suricata-Main] 2025-07-10 17:33:53 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[14288 - Suricata-Main] 2025-07-10 17:33:53 Info: suricata: Setting engine mode to IDS mode by default
+[14288 - Suricata-Main] 2025-07-10 17:33:53 Info: exception-policy: master exception-policy set to: auto
+[17528 - Suricata-Main] 2025-07-10 18:00:08 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17528 - Suricata-Main] 2025-07-10 18:00:08 Info: cpu: CPUs/cores online: 8
+[17528 - Suricata-Main] 2025-07-10 18:00:08 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17528 - Suricata-Main] 2025-07-10 18:00:08 Info: suricata: Setting engine mode to IDS mode by default
+[17528 - Suricata-Main] 2025-07-10 18:00:08 Info: exception-policy: master exception-policy set to: auto
+[18648 - Suricata-Main] 2025-07-10 18:06:03 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[18648 - Suricata-Main] 2025-07-10 18:06:03 Info: cpu: CPUs/cores online: 8
+[18648 - Suricata-Main] 2025-07-10 18:06:03 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[18648 - Suricata-Main] 2025-07-10 18:06:03 Info: suricata: Setting engine mode to IDS mode by default
+[18648 - Suricata-Main] 2025-07-10 18:06:03 Info: exception-policy: master exception-policy set to: auto
+[7224 - Suricata-Main] 2025-07-10 18:34:36 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[7224 - Suricata-Main] 2025-07-10 18:34:36 Info: cpu: CPUs/cores online: 8
+[7224 - Suricata-Main] 2025-07-10 18:34:36 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[7224 - Suricata-Main] 2025-07-10 18:34:36 Info: suricata: Setting engine mode to IDS mode by default
+[7224 - Suricata-Main] 2025-07-10 18:34:36 Info: exception-policy: master exception-policy set to: auto
+[23468 - Suricata-Main] 2025-07-10 18:36:24 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23468 - Suricata-Main] 2025-07-10 18:36:24 Info: cpu: CPUs/cores online: 8
+[23468 - Suricata-Main] 2025-07-10 18:36:24 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23468 - Suricata-Main] 2025-07-10 18:36:24 Info: suricata: Setting engine mode to IDS mode by default
+[23468 - Suricata-Main] 2025-07-10 18:36:24 Info: exception-policy: master exception-policy set to: auto
+[5004 - Suricata-Main] 2025-07-10 18:37:30 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[5004 - Suricata-Main] 2025-07-10 18:37:30 Info: cpu: CPUs/cores online: 8
+[5004 - Suricata-Main] 2025-07-10 18:37:30 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[5004 - Suricata-Main] 2025-07-10 18:37:30 Info: suricata: Setting engine mode to IDS mode by default
+[5004 - Suricata-Main] 2025-07-10 18:37:30 Info: exception-policy: master exception-policy set to: auto
+[22544 - Suricata-Main] 2025-07-10 18:40:33 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22544 - Suricata-Main] 2025-07-10 18:40:33 Info: cpu: CPUs/cores online: 8
+[22544 - Suricata-Main] 2025-07-10 18:40:33 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22544 - Suricata-Main] 2025-07-10 18:40:33 Info: suricata: Setting engine mode to IDS mode by default
+[22544 - Suricata-Main] 2025-07-10 18:40:33 Info: exception-policy: master exception-policy set to: auto
+[19848 - Suricata-Main] 2025-07-10 18:45:52 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[19848 - Suricata-Main] 2025-07-10 18:45:52 Info: cpu: CPUs/cores online: 8
+[19848 - Suricata-Main] 2025-07-10 18:45:52 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[19848 - Suricata-Main] 2025-07-10 18:45:52 Info: suricata: Setting engine mode to IDS mode by default
+[19848 - Suricata-Main] 2025-07-10 18:45:52 Info: exception-policy: master exception-policy set to: auto
+[10440 - Suricata-Main] 2025-07-10 18:46:49 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[10440 - Suricata-Main] 2025-07-10 18:46:49 Info: cpu: CPUs/cores online: 8
+[10440 - Suricata-Main] 2025-07-10 18:46:49 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[10440 - Suricata-Main] 2025-07-10 18:46:49 Info: suricata: Setting engine mode to IDS mode by default
+[10440 - Suricata-Main] 2025-07-10 18:46:49 Info: exception-policy: master exception-policy set to: auto
+[5420 - Suricata-Main] 2025-07-10 18:52:29 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[5420 - Suricata-Main] 2025-07-10 18:52:29 Info: cpu: CPUs/cores online: 8
+[5420 - Suricata-Main] 2025-07-10 18:52:29 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[5420 - Suricata-Main] 2025-07-10 18:52:29 Info: suricata: Setting engine mode to IDS mode by default
+[5420 - Suricata-Main] 2025-07-10 18:52:29 Info: exception-policy: master exception-policy set to: auto
+[16124 - Suricata-Main] 2025-07-10 21:04:00 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[16124 - Suricata-Main] 2025-07-10 21:04:00 Info: cpu: CPUs/cores online: 8
+[16124 - Suricata-Main] 2025-07-10 21:04:00 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[16124 - Suricata-Main] 2025-07-10 21:04:00 Info: suricata: Setting engine mode to IDS mode by default
+[16124 - Suricata-Main] 2025-07-10 21:04:00 Info: exception-policy: master exception-policy set to: auto
+[8876 - Suricata-Main] 2025-07-10 21:07:29 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[8876 - Suricata-Main] 2025-07-10 21:07:29 Info: cpu: CPUs/cores online: 8
+[8876 - Suricata-Main] 2025-07-10 21:07:29 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[8876 - Suricata-Main] 2025-07-10 21:07:29 Info: suricata: Setting engine mode to IDS mode by default
+[8876 - Suricata-Main] 2025-07-10 21:07:29 Info: exception-policy: master exception-policy set to: auto
+[16172 - Suricata-Main] 2025-07-10 21:45:43 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[16172 - Suricata-Main] 2025-07-10 21:45:43 Info: cpu: CPUs/cores online: 8
+[16172 - Suricata-Main] 2025-07-10 21:45:43 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[16172 - Suricata-Main] 2025-07-10 21:45:43 Info: suricata: Setting engine mode to IDS mode by default
+[16172 - Suricata-Main] 2025-07-10 21:45:43 Info: exception-policy: master exception-policy set to: auto
+[23528 - Suricata-Main] 2025-07-10 22:39:56 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23528 - Suricata-Main] 2025-07-10 22:39:56 Info: cpu: CPUs/cores online: 8
+[23528 - Suricata-Main] 2025-07-10 22:39:56 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23528 - Suricata-Main] 2025-07-10 22:39:56 Info: suricata: Setting engine mode to IDS mode by default
+[23528 - Suricata-Main] 2025-07-10 22:39:56 Info: exception-policy: master exception-policy set to: auto
+[23496 - Suricata-Main] 2025-07-10 22:56:56 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23496 - Suricata-Main] 2025-07-10 22:56:56 Info: cpu: CPUs/cores online: 8
+[23496 - Suricata-Main] 2025-07-10 22:56:56 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23496 - Suricata-Main] 2025-07-10 22:56:56 Info: suricata: Setting engine mode to IDS mode by default
+[23496 - Suricata-Main] 2025-07-10 22:56:56 Info: exception-policy: master exception-policy set to: auto
+[15512 - Suricata-Main] 2025-07-10 23:01:19 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[15512 - Suricata-Main] 2025-07-10 23:01:19 Info: cpu: CPUs/cores online: 8
+[15512 - Suricata-Main] 2025-07-10 23:01:19 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[15512 - Suricata-Main] 2025-07-10 23:01:19 Info: suricata: Setting engine mode to IDS mode by default
+[15512 - Suricata-Main] 2025-07-10 23:01:19 Info: exception-policy: master exception-policy set to: auto
+[25460 - Suricata-Main] 2025-07-10 23:29:55 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25460 - Suricata-Main] 2025-07-10 23:29:55 Info: cpu: CPUs/cores online: 8
+[25460 - Suricata-Main] 2025-07-10 23:29:55 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25460 - Suricata-Main] 2025-07-10 23:29:55 Info: suricata: Setting engine mode to IDS mode by default
+[25460 - Suricata-Main] 2025-07-10 23:29:55 Info: exception-policy: master exception-policy set to: auto
+[16288 - Suricata-Main] 2025-07-10 23:33:44 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[16288 - Suricata-Main] 2025-07-10 23:33:44 Info: cpu: CPUs/cores online: 8
+[16288 - Suricata-Main] 2025-07-10 23:33:44 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[16288 - Suricata-Main] 2025-07-10 23:33:44 Info: suricata: Setting engine mode to IDS mode by default
+[16288 - Suricata-Main] 2025-07-10 23:33:44 Info: exception-policy: master exception-policy set to: auto
+[22852 - Suricata-Main] 2025-07-10 23:36:35 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22852 - Suricata-Main] 2025-07-10 23:36:35 Info: cpu: CPUs/cores online: 8
+[22852 - Suricata-Main] 2025-07-10 23:36:35 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22852 - Suricata-Main] 2025-07-10 23:36:35 Info: suricata: Setting engine mode to IDS mode by default
+[22852 - Suricata-Main] 2025-07-10 23:36:35 Info: exception-policy: master exception-policy set to: auto
+[14084 - Suricata-Main] 2025-07-10 23:37:53 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[14084 - Suricata-Main] 2025-07-10 23:37:53 Info: cpu: CPUs/cores online: 8
+[14084 - Suricata-Main] 2025-07-10 23:37:53 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[14084 - Suricata-Main] 2025-07-10 23:37:53 Info: suricata: Setting engine mode to IDS mode by default
+[14084 - Suricata-Main] 2025-07-10 23:37:53 Info: exception-policy: master exception-policy set to: auto
+[21900 - Suricata-Main] 2025-07-12 17:33:27 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21900 - Suricata-Main] 2025-07-12 17:33:27 Info: cpu: CPUs/cores online: 8
+[21900 - Suricata-Main] 2025-07-12 17:33:27 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21900 - Suricata-Main] 2025-07-12 17:33:27 Info: suricata: Setting engine mode to IDS mode by default
+[21900 - Suricata-Main] 2025-07-12 17:33:27 Info: exception-policy: master exception-policy set to: auto
+[23036 - Suricata-Main] 2025-07-28 13:29:52 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[23036 - Suricata-Main] 2025-07-28 13:29:52 Info: cpu: CPUs/cores online: 8
+[23036 - Suricata-Main] 2025-07-28 13:29:52 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[23036 - Suricata-Main] 2025-07-28 13:29:52 Info: suricata: Setting engine mode to IDS mode by default
+[23036 - Suricata-Main] 2025-07-28 13:29:52 Info: exception-policy: master exception-policy set to: auto
+[10836 - Suricata-Main] 2025-07-28 14:32:39 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[10836 - Suricata-Main] 2025-07-28 14:32:39 Info: cpu: CPUs/cores online: 8
+[10836 - Suricata-Main] 2025-07-28 14:32:39 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[10836 - Suricata-Main] 2025-07-28 14:32:39 Info: suricata: Setting engine mode to IDS mode by default
+[10836 - Suricata-Main] 2025-07-28 14:32:39 Info: exception-policy: master exception-policy set to: auto
+[17448 - Suricata-Main] 2025-07-28 16:45:56 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[17448 - Suricata-Main] 2025-07-28 16:45:56 Info: cpu: CPUs/cores online: 8
+[17448 - Suricata-Main] 2025-07-28 16:45:56 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[17448 - Suricata-Main] 2025-07-28 16:45:56 Info: suricata: Setting engine mode to IDS mode by default
+[17448 - Suricata-Main] 2025-07-28 16:45:56 Info: exception-policy: master exception-policy set to: auto
+[25884 - Suricata-Main] 2025-07-28 17:06:48 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[25884 - Suricata-Main] 2025-07-28 17:06:48 Info: cpu: CPUs/cores online: 8
+[25884 - Suricata-Main] 2025-07-28 17:06:48 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[25884 - Suricata-Main] 2025-07-28 17:06:48 Info: suricata: Setting engine mode to IDS mode by default
+[25884 - Suricata-Main] 2025-07-28 17:06:48 Info: exception-policy: master exception-policy set to: auto
+[22272 - Suricata-Main] 2025-08-08 14:14:20 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[22272 - Suricata-Main] 2025-08-08 14:14:20 Info: cpu: CPUs/cores online: 8
+[22272 - Suricata-Main] 2025-08-08 14:14:20 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[22272 - Suricata-Main] 2025-08-08 14:14:20 Info: suricata: Setting engine mode to IDS mode by default
+[22272 - Suricata-Main] 2025-08-08 14:14:20 Info: exception-policy: master exception-policy set to: auto
+[4136 - Suricata-Main] 2025-08-09 10:42:46 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[4136 - Suricata-Main] 2025-08-09 10:42:46 Info: cpu: CPUs/cores online: 8
+[4136 - Suricata-Main] 2025-08-09 10:42:46 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[4136 - Suricata-Main] 2025-08-09 10:42:46 Info: suricata: Setting engine mode to IDS mode by default
+[4136 - Suricata-Main] 2025-08-09 10:42:46 Info: exception-policy: master exception-policy set to: auto
+[21052 - Suricata-Main] 2025-08-22 18:58:28 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21052 - Suricata-Main] 2025-08-22 18:58:28 Info: cpu: CPUs/cores online: 8
+[21052 - Suricata-Main] 2025-08-22 18:58:28 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21052 - Suricata-Main] 2025-08-22 18:58:28 Info: suricata: Setting engine mode to IDS mode by default
+[21052 - Suricata-Main] 2025-08-22 18:58:28 Info: exception-policy: master exception-policy set to: auto
+[16992 - Suricata-Main] 2025-08-25 19:35:38 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[16992 - Suricata-Main] 2025-08-25 19:35:38 Info: cpu: CPUs/cores online: 8
+[16992 - Suricata-Main] 2025-08-25 19:35:38 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[16992 - Suricata-Main] 2025-08-25 19:35:38 Info: suricata: Setting engine mode to IDS mode by default
+[16992 - Suricata-Main] 2025-08-25 19:35:38 Info: exception-policy: master exception-policy set to: auto
+[20964 - Suricata-Main] 2025-08-28 17:54:53 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[20964 - Suricata-Main] 2025-08-28 17:54:53 Info: cpu: CPUs/cores online: 8
+[20964 - Suricata-Main] 2025-08-28 17:54:53 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[20964 - Suricata-Main] 2025-08-28 17:54:53 Info: suricata: Setting engine mode to IDS mode by default
+[20964 - Suricata-Main] 2025-08-28 17:54:53 Info: exception-policy: master exception-policy set to: auto
+[10324 - Suricata-Main] 2025-08-28 19:28:01 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[10324 - Suricata-Main] 2025-08-28 19:28:01 Info: cpu: CPUs/cores online: 8
+[10324 - Suricata-Main] 2025-08-28 19:28:01 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[10324 - Suricata-Main] 2025-08-28 19:28:01 Info: suricata: Setting engine mode to IDS mode by default
+[10324 - Suricata-Main] 2025-08-28 19:28:01 Info: exception-policy: master exception-policy set to: auto
+[24112 - Suricata-Main] 2025-08-28 19:39:30 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[24112 - Suricata-Main] 2025-08-28 19:39:30 Info: cpu: CPUs/cores online: 8
+[24112 - Suricata-Main] 2025-08-28 19:39:30 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[24112 - Suricata-Main] 2025-08-28 19:39:30 Info: suricata: Setting engine mode to IDS mode by default
+[24112 - Suricata-Main] 2025-08-28 19:39:30 Info: exception-policy: master exception-policy set to: auto
+[21832 - Suricata-Main] 2025-08-29 13:10:33 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[21832 - Suricata-Main] 2025-08-29 13:10:33 Info: cpu: CPUs/cores online: 8
+[21832 - Suricata-Main] 2025-08-29 13:10:33 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[21832 - Suricata-Main] 2025-08-29 13:10:33 Info: suricata: Setting engine mode to IDS mode by default
+[21832 - Suricata-Main] 2025-08-29 13:10:33 Info: exception-policy: master exception-policy set to: auto
+[13524 - Suricata-Main] 2025-09-01 13:20:58 Notice: suricata: This is Suricata version 7.0.8 RELEASE running in SYSTEM mode
+[13524 - Suricata-Main] 2025-09-01 13:20:58 Info: cpu: CPUs/cores online: 8
+[13524 - Suricata-Main] 2025-09-01 13:20:58 Notice: runmodes: thread stack size of 0 to too small: setting to 512k
+[13524 - Suricata-Main] 2025-09-01 13:20:58 Info: suricata: Setting engine mode to IDS mode by default
+[13524 - Suricata-Main] 2025-09-01 13:20:58 Info: exception-policy: master exception-policy set to: auto
